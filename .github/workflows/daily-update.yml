@@ -1,0 +1,32 @@
+name: Daily IPTV playlist update
+
+on:
+  schedule:
+    # 02:31 UTC = 08:31 Asia/Dhaka, every day
+    - cron: "31 2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild playlist (check links, replace dead ones)
+        run: python3 update.py
+      - name: Commit if changed
+        run: |
+          git config user.name "playlist-bot"
+          git config user.email "actions@github.com"
+          git add playlist.m3u report.json
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "Daily playlist update $(date -u +%F)"
+            git push
+          fi
