@@ -16,56 +16,56 @@
 # শুধু যেসব লিংক প্রকাশের অধিকার আপনার আছে সেগুলোই বসান।
 # ============================================================
 
-##EXTINF:-1 tvg-id="asiantv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Asian TV 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="asiantv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Asian TV 🇧🇩
+https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
 
-##EXTINF:-1 tvg-id="atnbanglauk.bd@SD" tvg-logo="" group-title="🎭 Entertainment",ATN Bangla UK 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="atnbanglauk.bd@SD" tvg-logo="" group-title="🎭 Entertainment",ATN Bangla UK 🇧🇩
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
 
-##EXTINF:-1 tvg-id="banglatv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Bangla TV 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="banglatv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Bangla TV 🇧🇩
+https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 
-##EXTINF:-1 tvg-id="BijoyTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="🎭 Entertainment",Bijoy TV
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="BijoyTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="🎭 Entertainment",Bijoy TV
+https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 
-##EXTINF:-1 tvg-id="btvchattogram.bd@SD" tvg-logo="" group-title="🎭 Entertainment",BTV Chattogram 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="btvchattogram.bd@SD" tvg-logo="" group-title="🎭 Entertainment",BTV Chattogram 🇧🇩
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
-##EXTINF:-1 tvg-id="btvnational.bd@SD" tvg-logo="" group-title="🎭 Entertainment",BTV National 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="btvnational.bd@SD" tvg-logo="" group-title="🎭 Entertainment",BTV National 🇧🇩
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
-##EXTINF:-1 tvg-id="Channel1.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-1.png" group-title="🎭 Entertainment",Channel 1
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="Channel1.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-1.png" group-title="🎭 Entertainment",Channel 1
+https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
 
-##EXTINF:-1 tvg-id="channel9.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel 9 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="channel9.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel 9 🇧🇩
+https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 
 ##EXTINF:-1 tvg-id="Channel16.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-16.png" group-title="🎭 Entertainment",Channel 16
 ## এখানে লিংক বসান
 
-##EXTINF:-1 tvg-id="channeli.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel I 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="channeli.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel I 🇧🇩
+https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 
-##EXTINF:-1 tvg-id="COLORS BANGLA" tvg-logo="https://i.postimg.cc/cH7jwYcT/COLORS-BANGLA.webp" group-title="🎭 Entertainment",COLORS BANGLA
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="COLORS BANGLA" tvg-logo="https://i.postimg.cc/cH7jwYcT/COLORS-BANGLA.webp" group-title="🎭 Entertainment",COLORS BANGLA
+http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
 
-##EXTINF:-1 tvg-id="deeptotv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Deepto TV 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="deeptotv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Deepto TV 🇧🇩
+https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 
-##EXTINF:-1 tvg-id="deshtv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Desh TV 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="deshtv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Desh TV 🇧🇩
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8
 
 ##EXTINF:-1 tvg-id="globaltv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Global TV 🇧🇩
-## এখানে লিংক বসান
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8
 
 ##EXTINF:-1 tvg-id="JalshaBanglaBD.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalsha-bangla-bd.png" group-title="🎭 Entertainment",Jalsha Bangla BD
 ## এখানে লিংক বসান
 
-##EXTINF:-1 tvg-id="maasranga.in@SD" tvg-logo="" group-title="🎭 Entertainment",Maasranga HD BD
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="maasranga.in@SD" tvg-logo="" group-title="🎭 Entertainment",Maasranga HD BD
+https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
 
-##EXTINF:-1 tvg-id="mohonatv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Mohona TV 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="mohonatv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Mohona TV 🇧🇩
+https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 
 ##EXTINF:-1 tvg-id="nagorik.in@SD" tvg-logo="" group-title="🎭 Entertainment",Nagorik HD 🇮🇳
 ## এখানে লিংক বসান
@@ -73,92 +73,92 @@
 ##EXTINF:-1 tvg-id="nagoriktv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Nagorik TV 🇧🇩
 ## এখানে লিংক বসান
 
-##EXTINF:-1 tvg-id="ntveurope.bd@SD" tvg-logo="" group-title="🎭 Entertainment",NTV Europe 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="ntveurope.bd@SD" tvg-logo="" group-title="🎭 Entertainment",NTV Europe 🇧🇩
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 
-##EXTINF:-1 tvg-id="SATV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sa-tv.png" group-title="🎭 Entertainment",SA TV
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="SATV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sa-tv.png" group-title="🎭 Entertainment",SA TV
+https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 
-##EXTINF:-1 tvg-id="SunBangla" tvg-logo="" group-title="🎭 Entertainment",Sun Bangla 🇮🇳
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="SunBangla" tvg-logo="" group-title="🎭 Entertainment",Sun Bangla 🇮🇳
+http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8
 
-##EXTINF:-1 tvg-id="academytv.in@SD" tvg-logo="" group-title="🎭 Entertainment",Academy TV 🇮🇳
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="academytv.in@SD" tvg-logo="" group-title="🎭 Entertainment",Academy TV 🇮🇳
+https://atomic.streamnet.ro/academia.m3u8
 
-##EXTINF:-1 tvg-id="arydigital.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Ary Digital 🇵🇰
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="arydigital.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Ary Digital 🇵🇰
+https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 
 ##EXTINF:-1 tvg-id="greenentertainment.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Green Entertainment 🇵🇰
 ## এখানে লিংক বসান
 
-##EXTINF:-1 tvg-id="humsitaray.pk@SD" tvg-logo="" group-title="🎭 Entertainment",HUM Sitaray 🇵🇰
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="humsitaray.pk@SD" tvg-logo="" group-title="🎭 Entertainment",HUM Sitaray 🇵🇰
+https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
 
-##EXTINF:-1 tvg-id="sony_entertainmaint_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" group-title="🎭 Entertainment",Sony Entertainment
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="sony_entertainmaint_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" group-title="🎭 Entertainment",Sony Entertainment
+https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 
-##EXTINF:-1 tvg-id="sony_sab_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sab.png" group-title="🎭 Entertainment",Sony SAB
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="sony_sab_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sab.png" group-title="🎭 Entertainment",Sony SAB
+https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
 
-##EXTINF:-1 tvg-id="52" tvg-logo="https://i.postimg.cc/05cgH36Q/Zee-TV.jpg" group-title="🎭 Entertainment",ZEE TV HD
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="52" tvg-logo="https://i.postimg.cc/05cgH36Q/Zee-TV.jpg" group-title="🎭 Entertainment",ZEE TV HD
+https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 
-##EXTINF:-1 tvg-id="ZeeAnmol.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-anmol.png" group-title="🎭 Entertainment",Zee Anmol
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="ZeeAnmol.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-anmol.png" group-title="🎭 Entertainment",Zee Anmol
+https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 
-##EXTINF:-1 tvg-id="AamarBangla.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" group-title="🎬 Movies",Amar Bangla
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="AamarBangla.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" group-title="🎬 Movies",Amar Bangla
+http://115.187.41.216:8080/hls/amarbangla/index.m3u8
 
-##EXTINF:-1 tvg-id="AmarBanglaDigital.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" group-title="🎬 Movies",Amar Bangla Digital
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="AmarBanglaDigital.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" group-title="🎬 Movies",Amar Bangla Digital
+http://115.187.41.216:8080/hls/amardigital/index.m3u8
 
-##EXTINF:-1 tvg-id="BPrimeBangla.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" group-title="🎬 Movies",B Prime Bangla
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="BPrimeBangla.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" group-title="🎬 Movies",B Prime Bangla
+https://ranacable.duckdns.org/Bprimebangla/index.m3u8
 
-##EXTINF:-1 tvg-id="BanglaPlus.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png" group-title="🎬 Movies",Bangla Plus
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="BanglaPlus.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png" group-title="🎬 Movies",Bangla Plus
+https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
-##EXTINF:-1 tvg-id="51" tvg-logo="https://i.postimg.cc/ncSJM5px/And-Picture.jpg" group-title="🎬 Movies",&PICTURES HD
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="51" tvg-logo="https://i.postimg.cc/ncSJM5px/And-Picture.jpg" group-title="🎬 Movies",&PICTURES HD
+https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
 
-##EXTINF:-1 tvg-id="" tvg-logo="" group-title="🎬 Movies",Action Hollywood Movies
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🎬 Movies",Action Hollywood Movies
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
-##EXTINF:-1 tvg-id="custom.hbo2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" group-title="🎬 Movies",HBO 2
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="custom.hbo2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" group-title="🎬 Movies",HBO 2
+http://190.108.91.206:9050/play/a035/index.m3u8
 
-##EXTINF:-1 tvg-id="hbosignature.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png" group-title="🎬 Movies",HBO Signature
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="hbosignature.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png" group-title="🎬 Movies",HBO Signature
+http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00%3A1A%3A79%3A07%3A07%3A43
 
-##EXTINF:-1 tvg-id="RojaMovies.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-movies.png" group-title="🎬 Movies",Roja Movies
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="RojaMovies.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-movies.png" group-title="🎬 Movies",Roja Movies
+https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
 
-##EXTINF:-1 tvg-id="sony_max_2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="Indian Movies",Sony Max 2
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="sony_max_2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="Indian Movies",Sony Max 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 
-##EXTINF:-1 tvg-id="sony_pix_hd" tvg-logo="logos/sony-pix-hd.png" group-title="🎬 Movies",Sony Pix HD
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="sony_pix_hd" tvg-logo="logos/sony-pix-hd.png" group-title="🎬 Movies",Sony Pix HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 
-##EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select
+https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 
-##EXTINF:-1 tvg-id="atnnews.bd@SD" tvg-logo="" group-title="📰 News",ATN News 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="atnnews.bd@SD" tvg-logo="" group-title="📰 News",ATN News 🇧🇩
+https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
 
 ##EXTINF:-1 tvg-id="News24.bd@SD" tvg-logo="" group-title="📰 News",News 24 🇧🇩
 ## এখানে লিংক বসান
 
-##EXTINF:-1 tvg-id="ekattortv.bd@SD" tvg-logo="" group-title="📰 News",Ekattor TV 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="ekattortv.bd@SD" tvg-logo="" group-title="📰 News",Ekattor TV 🇧🇩
+https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 
-##EXTINF:-1 tvg-id="jagonews24.bd@SD" tvg-logo="" group-title="📰 News",Jago News 24 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="jagonews24.bd@SD" tvg-logo="" group-title="📰 News",Jago News 24 🇧🇩
+https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 
 ##EXTINF:-1 tvg-id="IndependentTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/independent-tv.png" group-title="📰 News",Independent TV
 ## এখানে লিংক বসান
 
-##EXTINF:-1 tvg-id="jamunatv.bd@SD" tvg-logo="" group-title="📰 News",Jamuna TV 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="jamunatv.bd@SD" tvg-logo="" group-title="📰 News",Jamuna TV 🇧🇩
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 
 ##EXTINF:-1 tvg-id="somoytv.bd@SD" tvg-logo="" group-title="📰 News",Somoy TV 🇧🇩
 ## এখানে লিংক বসান
