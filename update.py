@@ -84,7 +84,33 @@ def main():
     args = ap.parse_args()
 
     template = json.loads((HERE / "channels.json").read_text())["channels"]
-    pool = parse(fetch(INDEX_URL))
+
+    # Sources come from sources.json: each entry is either a full
+    # "url" or a GitHub "repo" + "path" (optional "branch").
+    # Only add sources you have the right to redistribute, e.g.
+    # broadcasters' public free-to-air playlists such as iptv-org.
+    pool = []
+    sources_file = HERE / "sources.json"
+    entries = []
+    if sources_file.exists():
+        entries = json.loads(sources_file.read_text()).get("sources", [])
+    if not entries:
+        entries = [{"name": "iptv-org", "url": INDEX_URL}]
+    for entry in entries:
+        url = entry.get("url")
+        if not url and entry.get("repo") and entry.get("path"):
+            branch = entry.get("branch", "main")
+            url = ("https://raw.githubusercontent.com/"
+                   f"{entry['repo']}/{branch}/{entry['path']}")
+        if not url:
+            continue
+        try:
+            got = parse(fetch(url))
+            print(f"source {entry.get('name', url)}: {len(got)}")
+            pool += got
+        except Exception as e:
+            print(f"source {entry.get('name', url)}: FAILED ({e})")
+
     custom = HERE / "custom_sources.m3u"
     if custom.exists():
         pool += parse(custom.read_text(errors="ignore"))
