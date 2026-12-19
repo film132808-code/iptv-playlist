@@ -13,7 +13,7 @@ Daily IPTV playlist updater.
   template and in report.json, and are added automatically if a
   source appears later.
 """
-import argparse, json, re, unicodedata, urllib.request
+import argparse, json, re, sys, unicodedata, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -60,21 +60,50 @@ def parse(text):
             })
     return entries
 
+def _get(url, limit=65536, range_bytes=None):
+    headers = dict(UA)
+    if range_bytes:
+        headers["Range"] = f"bytes=0-{range_bytes - 1}"
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=8) as r:
+        if r.status not in (200, 206):
+            return None
+        return r.read(limit)
+
 def alive(url):
+    """A stream is working only if real media data comes back.
+
+    For HLS this follows the master playlist to a variant and then
+    downloads the start of an actual video segment, so a manifest
+    that loads but whose segments are dead does not count.
+    """
     try:
-        req = urllib.request.Request(
-            url, headers={**UA, "Range": "bytes=0-4096"})
-        with urllib.request.urlopen(req, timeout=8) as r:
-            if r.status not in (200, 206):
+        if ".m3u8" not in url.split("?")[0]:
+            head = _get(url, 4096, range_bytes=4096)
+            return bool(head) and b"<html" not in head[:512].lower()
+        manifest = _get(url)
+        if not manifest or b"#EXTM3U" not in manifest[:512]:
+            return False
+        text = manifest.decode("utf-8", "ignore")
+        lines = [l.strip() for l in text.splitlines() if l.strip()]
+        # master playlist -> follow the first variant
+        if "#EXT-X-STREAM-INF" in text:
+            variant = next((l for l in lines if not l.startswith("#")), None)
+            if not variant:
                 return False
-            head = r.read(4096)
-            # an HTML error/login page is not a stream
-            if b"<html" in head[:512].lower():
+            url = urllib.parse.urljoin(url, variant)
+            manifest = _get(url)
+            if not manifest or b"#EXTM3U" not in manifest[:512]:
                 return False
-            # HLS playlists must look like playlists
-            if ".m3u8" in url.split("?")[0] and b"#EXTM3U" not in head:
-                return False
-            return len(head) > 0
+            lines = [l.strip() for l in
+                     manifest.decode("utf-8", "ignore").splitlines()
+                     if l.strip()]
+        segment = next((l for l in lines if not l.startswith("#")), None)
+        if not segment:
+            return False
+        data = _get(urllib.parse.urljoin(url, segment),
+                    8192, range_bytes=8192)
+        return bool(data) and b"<html" not in data[:512].lower()
     except Exception:
         return False
 
@@ -172,6 +201,21 @@ def main():
                    f'group-title="{ch["group"]}",{ch["name"]}')
         out.append(pick["url"])
         report["included"] += 1
+
+    # Safety net: if this build lost more than 15% of the channels
+    # the previous build had (source or network outage), keep the
+    # old playlist instead of publishing a broken one.
+    previous = HERE / "report.json"
+    if previous.exists() and not args.no_check:
+        try:
+            old_included = json.loads(previous.read_text()).get("included", 0)
+        except Exception:
+            old_included = 0
+        if old_included and report["included"] < old_included * 0.85:
+            print(f"ABORT: channels {old_included} -> {report['included']} "
+                  "(>15% loss), keeping previous playlist",
+                  file=sys.stderr)
+            sys.exit(1)
 
     (HERE / "playlist.m3u").write_text("\n".join(out) + "\n")
     (HERE / "report.json").write_text(
