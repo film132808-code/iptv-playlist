@@ -1,0 +1,8 @@
+#EXTM3U
+# Official broadcaster streams found manually for channels that iptv-org
+# does not carry. Only add streams published by the broadcaster itself
+# or a licensed free platform. Checked daily like every other source.
+#EXTINF:-1 tvg-id="custom.redbulltv" group-title="⚽ Sports",Red Bull TV
+https://dms.redbull.tv/v5/destination/stv/stv-linear/personal_computer/http/en/en_US/playlist.m3u8
+#EXTINF:-1 tvg-id="GBBD1100002L5" group-title="📰 News",FRANCE 24 FAST 🇬🇧
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8

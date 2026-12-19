@@ -111,6 +111,11 @@ def main():
         except Exception as e:
             print(f"source {entry.get('name', url)}: FAILED ({e})")
 
+    # Hand-verified official broadcaster streams (committed to the repo)
+    official = HERE / "official_sources.m3u"
+    if official.exists():
+        pool = parse(official.read_text(errors="ignore")) + pool
+
     custom = HERE / "custom_sources.m3u"
     if custom.exists():
         pool += parse(custom.read_text(errors="ignore"))
