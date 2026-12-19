@@ -1,0 +1,323 @@
+#EXTM3U
+# ============================================================
+# manual_sources.m3u — আপনার নিজের লিংক বসানোর ফাইল
+# ============================================================
+# যেসব চ্যানেলের বৈধ পাবলিক সোর্স নেই, সেগুলো নিচে দেওয়া আছে।
+# কোনো চ্যানেলের লিংক আপনার কাছে থাকলে:
+#   1. ওই চ্যানেলের লাইনের শুরু থেকে '##' সরিয়ে '#' করুন
+#   2. পরের লাইনে '## এখানে লিংক বসান' মুছে আপনার লিংকটা বসান
+#   3. GitHub-এ Commit করুন
+# তাহলেই প্রতিদিনের অটো-আপডেটে বট লিংকটা পরীক্ষা করে
+# playlist.m3u-তে বসিয়ে দেবে। একই চ্যানেলের একাধিক লিংক দিলে
+# বট চলমানটাই বেছে নেবে, মরা লিংক বাদ যাবে।
+#
+# সতর্কতা: এই রিপো পাবলিক — এখানে বসানো লিংক সবাই দেখতে পাবে।
+# নিজের সাবস্ক্রিপশনের ব্যক্তিগত লিংক এখানে বসাবেন না।
+# শুধু যেসব লিংক প্রকাশের অধিকার আপনার আছে সেগুলোই বসান।
+# ============================================================
+
+##EXTINF:-1 tvg-id="asiantv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Asian TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="atnbanglauk.bd@SD" tvg-logo="" group-title="🎭 Entertainment",ATN Bangla UK 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="banglatv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Bangla TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="BijoyTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="🎭 Entertainment",Bijoy TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="btvchattogram.bd@SD" tvg-logo="" group-title="🎭 Entertainment",BTV Chattogram 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="btvnational.bd@SD" tvg-logo="" group-title="🎭 Entertainment",BTV National 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Channel1.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-1.png" group-title="🎭 Entertainment",Channel 1
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="channel9.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel 9 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Channel16.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-16.png" group-title="🎭 Entertainment",Channel 16
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="channeli.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel I 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="COLORS BANGLA" tvg-logo="https://i.postimg.cc/cH7jwYcT/COLORS-BANGLA.webp" group-title="🎭 Entertainment",COLORS BANGLA
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="deeptotv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Deepto TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="deshtv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Desh TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="globaltv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Global TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="JalshaBanglaBD.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalsha-bangla-bd.png" group-title="🎭 Entertainment",Jalsha Bangla BD
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="maasranga.in@SD" tvg-logo="" group-title="🎭 Entertainment",Maasranga HD BD
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="mohonatv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Mohona TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="nagorik.in@SD" tvg-logo="" group-title="🎭 Entertainment",Nagorik HD 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="nagoriktv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Nagorik TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ntveurope.bd@SD" tvg-logo="" group-title="🎭 Entertainment",NTV Europe 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SATV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sa-tv.png" group-title="🎭 Entertainment",SA TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SunBangla" tvg-logo="" group-title="🎭 Entertainment",Sun Bangla 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="academytv.in@SD" tvg-logo="" group-title="🎭 Entertainment",Academy TV 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="arydigital.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Ary Digital 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="greenentertainment.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Green Entertainment 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="humsitaray.pk@SD" tvg-logo="" group-title="🎭 Entertainment",HUM Sitaray 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="sony_entertainmaint_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" group-title="🎭 Entertainment",Sony Entertainment
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="sony_sab_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sab.png" group-title="🎭 Entertainment",Sony SAB
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="52" tvg-logo="https://i.postimg.cc/05cgH36Q/Zee-TV.jpg" group-title="🎭 Entertainment",ZEE TV HD
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ZeeAnmol.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-anmol.png" group-title="🎭 Entertainment",Zee Anmol
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="AamarBangla.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" group-title="🎬 Movies",Amar Bangla
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="AmarBanglaDigital.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" group-title="🎬 Movies",Amar Bangla Digital
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="BPrimeBangla.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" group-title="🎬 Movies",B Prime Bangla
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="BanglaPlus.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png" group-title="🎬 Movies",Bangla Plus
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="51" tvg-logo="https://i.postimg.cc/ncSJM5px/And-Picture.jpg" group-title="🎬 Movies",&PICTURES HD
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="" tvg-logo="" group-title="🎬 Movies",Action Hollywood Movies
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.hbo2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" group-title="🎬 Movies",HBO 2
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="hbosignature.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png" group-title="🎬 Movies",HBO Signature
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="RojaMovies.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-movies.png" group-title="🎬 Movies",Roja Movies
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="sony_max_2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="Indian Movies",Sony Max 2
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="sony_pix_hd" tvg-logo="logos/sony-pix-hd.png" group-title="🎬 Movies",Sony Pix HD
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="atnnews.bd@SD" tvg-logo="" group-title="📰 News",ATN News 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="News24.bd@SD" tvg-logo="" group-title="📰 News",News 24 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ekattortv.bd@SD" tvg-logo="" group-title="📰 News",Ekattor TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="jagonews24.bd@SD" tvg-logo="" group-title="📰 News",Jago News 24 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="IndependentTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/independent-tv.png" group-title="📰 News",Independent TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="jamunatv.bd@SD" tvg-logo="" group-title="📰 News",Jamuna TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="somoytv.bd@SD" tvg-logo="" group-title="📰 News",Somoy TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="BBCNews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/500px-BBC_News_2022_%28Alt%29.svg.png" group-title="📰 News",BBC News 🇬🇧
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="FOXLiveNow.us" tvg-logo="https://graph.facebook.com/livenowfox/picture?width=200&height=200" group-title="📰 News",FOX Live Now 🇺🇸
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="cmctv.in@SD" tvg-logo="" group-title="🎵 Music",CMC TV 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="JhankarTV.ca" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png" group-title="🎵 Music",Jhankar TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="M20Music.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m20-music.png" group-title="🎵 Music",M20 Music
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MONTVBangla.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mon-bangla-4a53249503.png" group-title="🎵 Music",Mon Bangla
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MusicBangla.bd@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-bangla.png" group-title="🎵 Music",Music Bangla
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Boni-Records.com.us" tvg-logo="http://media.boni-records.com/logo.png" group-title="🎵 Music",Music Channel 🇺🇸
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="bdf309a5-d732-45d8-989a-5ad5defd0224" tvg-logo="https://s3.aynaott.com/storage/c4f27e64c99b50629e7021b99ac9387a" group-title="🎵 Music",Power Turk
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="sunmusic.in@SD" tvg-logo="" group-title="🎵 Music",Sun Music 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="XITEHits.nl@UK" tvg-logo="https://i.imgur.com/N51Rp7E.png" group-title="🎵 Music",XITE Hits UK (1080p) 🇬🇧
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="AnimalPlanet.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png" group-title="🔬 Documentary & Science",Animal Planet
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.historytv18hindi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-tv18.png" group-title="🔬 Documentary & Science",History TV18 Hindi
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="NatGeoTV.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic.png" group-title="🔬 Documentary & Science",Nat Geo TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Wild Flix" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wild_flix_hindi.png" group-title="🔬 Documentary & Science",Wild Flix Hindi
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="WildPlanet.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wild-planet.png" group-title="🔬 Documentary & Science",Wild Planet
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.bdix.4k-travel-us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4k-travel.png" group-title="🍳 Lifestyle",4K Travel
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="DiscoveryTurbo.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-turbo.png" group-title="🍳 Lifestyle",Discovery Turbo
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="fashiontvparisloriginal.in@SD" tvg-logo="" group-title="🍳 Lifestyle",FashionTV Paris L'Original 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="fashiontvsecrets.in@SD" tvg-logo="" group-title="🍳 Lifestyle",FashionTV Secrets 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="InTravel.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/intravel.png" group-title="🍳 Lifestyle",InTravel
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="64305451fc3be5947773c339-6aaa2279083227098739435f" tvg-logo="https://provider-static.plex.tv/epg/cms/production/89e028d4-8ec3-4060-973e-e575ecada2c6/NOMAD_Logo_AllWhiteRDX.png" group-title="🍳 Lifestyle",Nomad Travel 🇬🇧
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="TLC.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tlc.png" group-title="🍳 Lifestyle",TLC (India)
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="TravelChannel.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-channel.png" group-title="🍳 Lifestyle",Travel Channel
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.travelxp.bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-xp-bangla-915b903e5920a0475a26.png" group-title="🍳 Lifestyle",Travel XP Bangla
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="TravelxpEnglish.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-xp.png" group-title="🍳 Lifestyle",Travelxp English
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ASports.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_sports.png" group-title="⚽ Sports",A Sports
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.beinsports1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png" group-title="⚽ Sports",beIN SPORTS 1
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.beinsports2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png" group-title="⚽ Sports",beIN SPORTS 2
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.beinsports3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png" group-title="⚽ Sports",beIN SPORTS 3
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Eurosport1.hu" tvg-logo="https://files.cdn.magio.tv/tv_logos/eurosport-1-hd.png" group-title="⚽ Sports",EuroSport1 🇭🇺
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="sonyten1.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports.png" group-title="⚽ Sports",FOX Sports
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="mrtvsports.in@SD" tvg-logo="" group-title="⚽ Sports",MRTV Sports 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="PrimaSportPPV1.ro@SD" tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/b05ce5d64523401d0fc3225c5b629019.png" group-title="⚽ Sports",Prima Sport PPV 1 🇷🇴
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="PrimaSportPPV2.ro@SD" tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/a8c4cd410038eab9d207fd2f15d4d1ce.png" group-title="⚽ Sports",Prima Sport PPV 2 🇷🇴
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" group-title="⚽ Sports",Sony Sports Ten 1
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SonySportsTen2.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-2.png" group-title="⚽ Sports",Sony Sports Ten 2
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SonySportsTen3.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-3-hindi.png" group-title="⚽ Sports",Sony Sports Ten 3
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="StarSports1Hindi.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" group-title="⚽ Sports",Star Sports 1 Hindi
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.tencricket" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-cricket.png" group-title="⚽ Sports",Ten Cricket
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="TenSports.pk" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="⚽ Sports",Ten Sports
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="clan.in@SD" tvg-logo="" group-title="🧸 Kids",Clan (RTVE) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="DisneyChannelHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hd_hindi.png" group-title="🧸 Kids",Disney Channel HD Hindi
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="🔬 Documentary & Science",Disney Channel (United States) (720p) 🇺🇸
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SonyYay.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="🧸 Kids",Sony Yay! (1080p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="aryqtv.pk@SD" tvg-logo="" group-title="🕌 Religious",ARY Qtv 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="deentv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deen_tv_bangla.png" group-title="🕌 Religious",Deen TV Bangla
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="IqraBangla.uk@SD" tvg-logo="https://i.imgur.com/BZBZAeC.png" group-title="🕌 Religious",Iqra Bangla (576p) 🇬🇧
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="IslamicTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/islamic_tv.png" group-title="🕌 Religious",Islamic TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MakkahLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_live.png" group-title="🕌 Religious",Makkah Live
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MedinaLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/medina_live.png" group-title="🕌 Religious",Madinah Live
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="PeaceTVBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_bangla.png" group-title="🕌 Religious",Peace TV Bangla
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SaudiQuranTV.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png" group-title="🕌 Religious",Saudi Quran TV
+## এখানে লিংক বসান

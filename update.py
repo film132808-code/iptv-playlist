@@ -4,9 +4,11 @@ Daily IPTV playlist updater.
 
 - channels.json is the fixed template: channel names, categories and
   order never change.
-- Stream links come only from iptv-org's public free-to-air index and
-  an optional local custom_sources.m3u (your own legitimate
-  subscription links; git-ignored, never published).
+- Stream links come from iptv-org's public free-to-air index,
+  official_sources.m3u (hand-verified official streams),
+  manual_sources.m3u (links the repo owner adds by hand; checked
+  every run, highest priority) and an optional local
+  custom_sources.m3u (git-ignored, never published).
 - Every candidate link is checked. If a channel's link is dead and a
   working alternative for the same channel exists, the working one is
   used. Channels with no legitimate working source stay in the
@@ -140,10 +142,22 @@ def main():
         except Exception as e:
             print(f"source {entry.get('name', url)}: FAILED ({e})")
 
-    # Hand-verified official broadcaster streams (committed to the repo)
-    official = HERE / "official_sources.m3u"
-    if official.exists():
-        pool = parse(official.read_text(errors="ignore")) + pool
+    # Priority order for candidate links (first working one wins):
+    #   1. manual_sources.m3u  - links the repo owner added by hand
+    #   2. official_sources.m3u - hand-verified official streams
+    #   3. sources.json playlists (iptv-org public streams)
+    #   4. custom_sources.m3u  - local only, git-ignored
+    # Manual links are checked every run like all others: if a
+    # manual link dies and another candidate works, the working
+    # one is used; if only the manual link exists it is kept.
+    front = []
+    for fname in ("manual_sources.m3u", "official_sources.m3u"):
+        f = HERE / fname
+        if f.exists():
+            got = parse(f.read_text(errors="ignore"))
+            print(f"{fname}: {len(got)}")
+            front += got
+    pool = front + pool
 
     custom = HERE / "custom_sources.m3u"
     if custom.exists():
