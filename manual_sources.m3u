@@ -56,7 +56,7 @@ https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="globaltv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Global TV 🇧🇩
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8
+https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 
 ##EXTINF:-1 tvg-id="JalshaBanglaBD.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalsha-bangla-bd.png" group-title="🎭 Entertainment",Jalsha Bangla BD
 ## এখানে লিংক বসান
@@ -145,8 +145,8 @@ https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 #EXTINF:-1 tvg-id="atnnews.bd@SD" tvg-logo="" group-title="📰 News",ATN News 🇧🇩
 https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
 
-##EXTINF:-1 tvg-id="News24.bd@SD" tvg-logo="" group-title="📰 News",News 24 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="News24.bd@SD" tvg-logo="" group-title="📰 News",News 24 🇧🇩
+https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
 
 #EXTINF:-1 tvg-id="ekattortv.bd@SD" tvg-logo="" group-title="📰 News",Ekattor TV 🇧🇩
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
@@ -155,7 +155,7 @@ https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IndependentTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/independent-tv.png" group-title="📰 News",Independent TV
-https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
+https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 
 #EXTINF:-1 tvg-id="jamunatv.bd@SD" tvg-logo="" group-title="📰 News",Jamuna TV 🇧🇩
 https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
