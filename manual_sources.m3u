@@ -321,3 +321,171 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 
 #EXTINF:-1 tvg-id="SaudiQuranTV.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png" group-title="🕌 Religious",Saudi Quran TV
 http://m.live.net.sa:1935/live/quran/playlist.m3u8
+
+# ============================================================
+# নিচের চ্যানেলগুলোর লিংক এখন চলছে না বা কোনো লিংক নেই।
+# আপনার কাছে চলমান লিংক থাকলে আগের মতোই '##' বদলে '#' করে
+# পরের লাইনে লিংক বসিয়ে Commit করুন।
+# ============================================================
+
+##EXTINF:-1 tvg-id="ATNBangla.bd" tvg-logo="" group-title="🎭 Entertainment",ATN Bangla (720p) 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="BanglaVision.bd" tvg-logo="" group-title="🎭 Entertainment",Bangla Vision (720p) 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="BoishakhiTV.bd" tvg-logo="https://i.ibb.co.com/bRWPFmnc/BOISHAKHI-TV-HD.png" group-title="🎭 Entertainment",Boishakhi TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="GaziTV.bd" tvg-logo="" group-title="🎭 Entertainment",Gazi TV (720p) 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MyTV.bd@SD" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="🎭 Entertainment",My TV (Bangladesh) (480p) 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="NexusTV.bd@SD" tvg-logo="https://i.imgur.com/XcJZKg4.png" group-title="🎭 Entertainment",Nexus TV (576p) 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="NTV.bd@SD" tvg-logo="https://i.imgur.com/l75bDTx.png" group-title="🎭 Entertainment",NTV (Bangladesh) (720p) 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SonyAath.in" tvg-logo="" group-title="🎭 Entertainment",Sony Aath (1080p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="APlusTV.pk@2" tvg-logo="" group-title="🎭 Entertainment",A-Plus TV 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Channel5.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="🎭 Entertainment",Channel 5 (Russia) (576p) 🇷🇺
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Rossiya1Vainah.ru@SD" tvg-logo="https://i.imgur.com/GnbNG0r.png" group-title="🎭 Entertainment",Rossiya 1 Vainah (576i) 🇷🇺
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SunSurya.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sun-surya-fbd1ea35f7.png" group-title="🎭 Entertainment",Sun Surya
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="AzCinema.mx@SD" tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="🎬 Movies",Az Cinema (1080p) 🇲🇽
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="🎬 Movies",B4U Bhojpuri (1080p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Goldmines2.in" tvg-logo="" group-title="🎬 Movies",Goldmines 2 (576p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="GoldminesBollywood.in" tvg-logo="" group-title="🎬 Movies",Goldmines Bollywood (576p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ManoranjanGrand.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Manoranjan Grand (720p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MixHollywood.eg@SD" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="🎬 Movies",Mix Hollywood (1080p) 🇪🇬
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="54" tvg-logo="https://i.postimg.cc/SQZ5GM52/Star-Movies.jpg" group-title="🎬 Movies",STAR MOVIES HD
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-logo="logos/zee-cinema.png" group-title="🎬 Movies",Zee Cinema
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="IN21000014R" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN21000014R_20261026T044106SQUARE.png" group-title="🎬 Movies",Zee Cine Classic 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="IN2100005T2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100005T2_20260623T013351SQUARE.png" group-title="🎬 Movies",Zee South Flix 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="dbcnews.bd@SD" tvg-logo="" group-title="📰 News",DBC News 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ekhontv.bd@SD" tvg-logo="" group-title="📰 News",Ekhon TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ABNNews.pk@1" tvg-logo="" group-title="📰 News",ABN News (360p) 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="arynews.pk@SD" tvg-logo="" group-title="📰 News",ARY News 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="USBA370000104" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA370000104_20261104T180445SQUARE.png" group-title="📰 News",CBS News 24/7 🇺🇸
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="8XM.pk@HD" tvg-logo="https://i.imgur.com/KLrfKRn.png" group-title="🎵 Music",8XM (576p) 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="AMC.af@SD" tvg-logo="https://i.imgur.com/yj8RNnG.png" group-title="🎵 Music",AMC (Afghanistan) (1080p) 🇦🇫
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="EskaTV.pl@SD" tvg-logo="https://i.imgur.com/N0eH0Cg.png" group-title="🎵 Music",Eska TV (1080p) 🇵🇱
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="EskaTVExtra.pl@SD" tvg-logo="https://i.imgur.com/pZAFshQ.png" group-title="🎵 Music",Eska TV Extra (1080p) 🇵🇱
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="🎵 Music",Jalwa TV (576p) 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="🎵 Music",KN Music TV 🇬🇧
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Mastiii.in@SD" tvg-logo="https://i.imgur.com/lxgXHx4.png" group-title="🎵 Music",Mastiii (576p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="🎵 Music",Muz-TV (576p) 🇷🇺
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SONGTVRussia.ru@SD" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="🎵 Music",SONGTV Russia 🇷🇺
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="SteelbirdMusic.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Steelbird_Music.png" group-title="🎵 Music",Steelbird Music (720p) [Not 24/7] 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="StrykTV.us@HD" tvg-logo="https://i.imgur.com/rKkHhkX.png" group-title="🎵 Music",Stryk TV (1080p) 🇺🇸
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="NationalGeographicWild.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="🔬 Documentary & Science",National Geographic Wild (Russia) (576p) 🇷🇺
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="🍳 Lifestyle",Domashniy (576p) 🇷🇺
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MasalaTV.pk@1" tvg-logo="" group-title="🍳 Lifestyle",Masala TV 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="TV5MondeStyle.fr" tvg-logo="" group-title="🍳 Lifestyle",TV5Monde Style (1080p) 🇫🇷
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="gazitv.bd@SD" tvg-logo="" group-title="⚽ Sports",Gazi TV 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="⚽ Sports",Golf Channel (United States) (576p) 🇺🇸
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="KTVSportPlus.kw@SD" tvg-logo="https://i.imgur.com/l4oX0gf.png" group-title="⚽ Sports",KTV Sport Plus (1080p) 🇰🇼
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ptvsports.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" group-title="⚽ Sports",PTV Sports 🇵🇰
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="custom.redbulltv" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/red-bull-tv.png" group-title="⚽ Sports",Red Bull TV
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="tsports.bd@SD" tvg-logo="" group-title="⚽ Sports",T Sports 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="DurontoTV.bd" tvg-logo="" group-title="🧸 Kids",Duronto TV (720p) 🇧🇩
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="🧸 Kids",MAX Anime (1080p) 🇻🇪
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="ZBCartoon.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png" group-title="🧸 Kids",ZB Cartoon (1080p) 🇮🇳
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="AXNWhite.pl@SD" tvg-logo="https://i.imgur.com/DaAyLE7.png" group-title="🎬 Movies",AXN White (Poland) (576i) 🇵🇱
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="HBOHits.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_hits.png" group-title="🎬 Movies",HBO Hits
+## এখানে লিংক বসান
+
+##EXTINF:-1 tvg-id="VOXMusicTV.pl@SD" tvg-logo="https://i.imgur.com/N993msF.png" group-title="🎵 Music",VOX Music TV (1080p) 🇵🇱
+## এখানে লিংক বসান

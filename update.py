@@ -147,15 +147,21 @@ def main():
     #   2. official_sources.m3u - hand-verified official streams
     #   3. sources.json playlists (iptv-org public streams)
     #   4. custom_sources.m3u  - local only, git-ignored
-    # Manual links are checked every run like all others: if a
-    # manual link dies and another candidate works, the working
-    # one is used; if only the manual link exists it is kept.
+    # Manual links are authoritative: the owner added them because
+    # they play on their network. A check from a foreign server
+    # failing (geo-block / BDIX) must not replace a manual link
+    # with a public alternative that may not play for the owner.
+    # Among manual links for one channel, a working one wins;
+    # if none responds, the first manual link is kept.
     front = []
     for fname in ("manual_sources.m3u", "official_sources.m3u"):
         f = HERE / fname
         if f.exists():
             got = parse(f.read_text(errors="ignore"))
             print(f"{fname}: {len(got)}")
+            if fname == "manual_sources.m3u":
+                for e in got:
+                    e["manual"] = True
             front += got
     pool = front + pool
 
@@ -163,11 +169,24 @@ def main():
     if custom.exists():
         pool += parse(custom.read_text(errors="ignore"))
 
+    # Curated logos for channels whose sources carry none
+    # (verified broadcaster logos, plus name badges in logos/).
+    logo_map = {}
+    logos_file = HERE / "logos.json"
+    if logos_file.exists():
+        logo_map = json.loads(logos_file.read_text())
+
     by_name, by_id = {}, {}
+    logo_by_id, logo_by_name = {}, {}
     for e in pool:
         by_name.setdefault(norm(e["name"]), []).append(e)
         if e["tvg_id"]:
             by_id.setdefault(norm_id(e["tvg_id"]), []).append(e)
+        if e.get("logo"):
+            if e["tvg_id"]:
+                logo_by_id.setdefault(norm_id(e["tvg_id"]), e["logo"])
+            key = (norm(e["name"]), country_of(e["tvg_id"]))
+            logo_by_name.setdefault(key, e["logo"])
 
     # candidate URLs per template channel (deduped, order preserved).
     # tvg-id matches come first. Name-only matches are accepted only
@@ -203,13 +222,21 @@ def main():
     for ch, cands in jobs:
         if not cands:
             report["no_source"].append(ch["name"]); continue
-        pick = next((e for e in cands if status.get(e["url"])), None)
+        manual = [e for e in cands if e.get("manual")]
+        usable = manual or cands
+        pick = next((e for e in usable if status.get(e["url"])), None)
         if pick is None:
-            pick = cands[0]
+            pick = usable[0]
             report["dead_kept"].append(ch["name"])
         else:
             report["working"] += 1
-        logo = ch.get("logo") or pick.get("logo", "")
+        logo = (ch.get("logo") or logo_map.get(ch["name"], "")
+                or pick.get("logo", "")
+                or logo_by_id.get(norm_id(ch.get("tvg_id") or ""), "")
+                or logo_by_name.get(
+                    (norm(ch["name"]),
+                     country_of(ch.get("tvg_id") or "")), "")
+                or next((e["logo"] for e in cands if e.get("logo")), ""))
         tvg = ch.get("tvg_id") or pick.get("tvg_id", "")
         out.append(f'#EXTINF:-1 tvg-id="{tvg}" tvg-logo="{logo}" '
                    f'group-title="{ch["group"]}",{ch["name"]}')
