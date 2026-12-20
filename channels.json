@@ -1183,6 +1183,12 @@
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png"
   },
   {
+   "name": "Cinemax Asia HD",
+   "group": "🎬 Movies",
+   "tvg_id": "CinemaxAsia.sg@HD",
+   "logo": "https://i.imgur.com/c8crJfA.png"
+  },
+  {
    "name": "Indywood TV (720p) 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "IndywoodTV.in@SD",
