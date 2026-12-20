@@ -6,3 +6,16 @@
 https://dms.redbull.tv/v5/destination/stv/stv-linear/personal_computer/http/en/en_US/playlist.m3u8
 #EXTINF:-1 tvg-id="GBBD1100002L5" group-title="📰 News",FRANCE 24 FAST 🇬🇧
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+# Bangladeshi free-to-air channels: alternate public host for the same
+# streams iptv-org lists (aynaott host returns 404; aynascope host is
+# unreachable from foreign servers but may play inside Bangladesh).
+#EXTINF:-1 tvg-id="ATNBangla.bd" group-title="🎭 Entertainment",ATN Bangla (720p) 🇧🇩
+http://tvsen5.aynascope.net/atnbangla/index.m3u8
+#EXTINF:-1 tvg-id="BanglaVision.bd" group-title="🎭 Entertainment",Bangla Vision (720p) 🇧🇩
+http://tvsen5.aynascope.net/banglavision/index.m3u8
+#EXTINF:-1 tvg-id="NTV.bd@SD" group-title="🎭 Entertainment",NTV (Bangladesh) (720p) 🇧🇩
+http://tvsen5.aynascope.net/xV4jEKf3D9zc/index.m3u8
+#EXTINF:-1 tvg-id="maasranga.in@SD" group-title="🎭 Entertainment",Maasranga HD BD
+http://tvsen5.aynascope.net/maasrangatv/index.m3u8
+#EXTINF:-1 tvg-id="RTV.bd" group-title="🎭 Entertainment",RTV (720p) 🇧🇩
+http://tvsen5.aynascope.net/RtvHD/index.m3u8
