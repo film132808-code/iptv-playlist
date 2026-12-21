@@ -46,3 +46,9 @@ https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
 # beIN Sports English 1 feed from iptv-org index for beIN SPORTS 1.
 #EXTINF:-1 tvg-id="custom.beinsports1" group-title="⚽ Sports",beIN SPORTS 1
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+# beIN SPORTS 2 Arabic MENA feed from iptv-org index.
+#EXTINF:-1 tvg-id="custom.beinsports2" group-title="⚽ Sports",beIN SPORTS 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+# beIN SPORTS 3 Arabic MENA feed from iptv-org index.
+#EXTINF:-1 tvg-id="custom.beinsports3" group-title="⚽ Sports",beIN SPORTS 3
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8

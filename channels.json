@@ -2761,6 +2761,18 @@
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_xtra.png"
   },
   {
+   "name": "beIN Sports Xtra 1",
+   "tvg_id": "beINSportsXtra1.qa@SD",
+   "logo": "https://i.imgur.com/O9lTxQA.png",
+   "group": "⚽ Sports"
+  },
+  {
+   "name": "beIN Sports Xtra 2",
+   "tvg_id": "beINSportsXtra2.qa@SD",
+   "logo": "https://i.imgur.com/08Y2CW1.png",
+   "group": "⚽ Sports"
+  },
+  {
    "name": "DD Sports (1080p) 🇮🇳",
    "group": "⚽ Sports",
    "tvg_id": "DDSports.in@SD",
