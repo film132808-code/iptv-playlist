@@ -1,1 +1,13 @@
-{"_note":"Legal public sources only. Fetched fresh on every build.","sources":[{"name":"iptv-org world index (broadcasters' public free-to-air streams)","url":"https://iptv-org.github.io/iptv/index.m3u"}]}
+{
+ "_note": "Legal public sources only. Fetched fresh on every build.",
+ "sources": [
+  {
+   "name": "iptv-org world index (broadcasters' public free-to-air streams)",
+   "url": "https://iptv-org.github.io/iptv/index.m3u"
+  },
+  {
+   "name": "Free-TV/IPTV (officially free channels only)",
+   "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+  }
+ ]
+}

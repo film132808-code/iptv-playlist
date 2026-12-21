@@ -40,9 +40,6 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
 #EXTINF:-1 tvg-id="channel9.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel 9 🇧🇩
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 
-##EXTINF:-1 tvg-id="Channel16.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-16.png" group-title="🎭 Entertainment",Channel 16
-## এখানে লিংক বসান
-
 #EXTINF:-1 tvg-id="channeli.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel I 🇧🇩
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 
@@ -66,9 +63,6 @@ https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
 
 #EXTINF:-1 tvg-id="mohonatv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Mohona TV 🇧🇩
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
-
-##EXTINF:-1 tvg-id="nagorik.in@SD" tvg-logo="" group-title="🎭 Entertainment",Nagorik HD 🇮🇳
-## এখানে লিংক বসান
 
 ##EXTINF:-1 tvg-id="nagoriktv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Nagorik TV 🇧🇩
 ## এখানে লিংক বসান

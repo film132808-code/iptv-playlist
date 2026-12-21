@@ -79,12 +79,6 @@
    "logo": ""
   },
   {
-   "name": "Channel 16",
-   "group": "🎭 Entertainment",
-   "tvg_id": "Channel16.bd",
-   "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-16.png"
-  },
-  {
    "name": "Channel I 🇧🇩",
    "group": "🎭 Entertainment",
    "tvg_id": "channeli.bd@SD",
@@ -185,12 +179,6 @@
    "group": "🎭 Entertainment",
    "tvg_id": "MyTV.bd@SD",
    "logo": "https://i.imgur.com/475qK5T.png"
-  },
-  {
-   "name": "Nagorik HD 🇮🇳",
-   "group": "🎭 Entertainment",
-   "tvg_id": "nagorik.in@SD",
-   "logo": ""
   },
   {
    "name": "Nagorik TV 🇧🇩",
