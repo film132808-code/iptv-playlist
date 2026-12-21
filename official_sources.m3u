@@ -70,3 +70,12 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 # Discovery Turbo English feed DiscoveryTurbo.us@SD from iptv-org index.
 #EXTINF:-1 tvg-id="DiscoveryTurbo.in@SD" group-title="Auto",Discovery Turbo
 http://41.205.93.154/ESPNNEWS/index.m3u8
+# EuroSport1 🇭🇺 English UK feed from iptv-org index.
+#EXTINF:-1 tvg-id="Eurosport1.hu" group-title="⚽ Sports",EuroSport1 🇭🇺
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+# Eurosport 1 UK (720p) 🇬🇧 English UK feed from iptv-org index.
+#EXTINF:-1 tvg-id="Eurosport1.fr@UK" group-title="⚽ Sports",Eurosport 1 UK (720p) 🇬🇧
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+# Eurosport 2 UK 🇬🇧 English UK feed from iptv-org index.
+#EXTINF:-1 tvg-id="Eurosport2.fr@UK" group-title="⚽ Sports",Eurosport 2 UK 🇬🇧
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
