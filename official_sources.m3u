@@ -79,3 +79,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playli
 # Eurosport 2 UK 🇬🇧 English UK feed from iptv-org index.
 #EXTINF:-1 tvg-id="Eurosport2.fr@UK" group-title="⚽ Sports",Eurosport 2 UK 🇬🇧
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+# Prima Sport PPV 1 🇷🇴 feed from iptv-org index.
+#EXTINF:-1 tvg-id="PrimaSportPPV1.ro@SD" group-title="⚽ Sports",Prima Sport PPV 1 🇷🇴
+http://91.235.165.117:8001/play/a07x/index.m3u8
+# Prima Sport PPV 2 🇷🇴 feed from iptv-org index.
+#EXTINF:-1 tvg-id="PrimaSportPPV2.ro@SD" group-title="⚽ Sports",Prima Sport PPV 2 🇷🇴
+http://91.235.165.117:8001/play/a07y/index.m3u8

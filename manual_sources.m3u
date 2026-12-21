@@ -240,11 +240,7 @@ https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
 #EXTINF:-1 tvg-id="mrtvsports.in@SD" tvg-logo="" group-title="⚽ Sports",MRTV Sports 🇮🇳
 https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 
-#EXTINF:-1 tvg-id="PrimaSportPPV1.ro@SD" tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/b05ce5d64523401d0fc3225c5b629019.png" group-title="⚽ Sports",Prima Sport PPV 1 🇷🇴
-http://91.235.165.117:8001/play/a07x/index.m3u8
 
-#EXTINF:-1 tvg-id="PrimaSportPPV2.ro@SD" tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/a8c4cd410038eab9d207fd2f15d4d1ce.png" group-title="⚽ Sports",Prima Sport PPV 2 🇷🇴
-http://91.235.165.117:8001/play/a07y/index.m3u8
 
 #EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" group-title="⚽ Sports",Sony Sports Ten 1
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
