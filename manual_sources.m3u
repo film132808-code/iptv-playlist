@@ -240,8 +240,6 @@ https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 ##EXTINF:-1 tvg-id="ASports.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_sports.png" group-title="⚽ Sports",A Sports
 ## এখানে লিংক বসান
 
-#EXTINF:-1 tvg-id="custom.beinsports1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png" group-title="⚽ Sports",beIN SPORTS 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
 
 #EXTINF:-1 tvg-id="custom.beinsports2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png" group-title="⚽ Sports",beIN SPORTS 2
 http://27.124.71.27/beIN_Sports_2/index.m3u8
