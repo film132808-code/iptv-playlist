@@ -43,7 +43,7 @@ https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 #EXTINF:-1 tvg-id="channeli.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Channel I 🇧🇩
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 
-#EXTINF:-1 tvg-id="COLORS BANGLA" tvg-logo="https://i.postimg.cc/cH7jwYcT/COLORS-BANGLA.webp" group-title="🎭 Entertainment",COLORS BANGLA
+#EXTINF:-1 tvg-id="ColorsBangla.in@SD" tvg-logo="https://i.postimg.cc/cH7jwYcT/COLORS-BANGLA.webp" group-title="🎭 Entertainment",Colors Bangla 🇮🇳
 http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
 
 #EXTINF:-1 tvg-id="deeptotv.bd@SD" tvg-logo="" group-title="🎭 Entertainment",Deepto TV 🇧🇩
@@ -73,65 +73,63 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="SATV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sa-tv.png" group-title="🎭 Entertainment",SA TV
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 
-#EXTINF:-1 tvg-id="SunBangla" tvg-logo="" group-title="🎭 Entertainment",Sun Bangla 🇮🇳
+#EXTINF:-1 tvg-id="SunBangla.in@SD" tvg-logo="" group-title="🎭 Entertainment",Sun Bangla 🇮🇳
 http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="academytv.in@SD" tvg-logo="" group-title="🎭 Entertainment",Academy TV 🇮🇳
 https://atomic.streamnet.ro/academia.m3u8
 
-#EXTINF:-1 tvg-id="arydigital.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Ary Digital 🇵🇰
+#EXTINF:-1 tvg-id="ARYDigital.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Ary Digital 🇵🇰
 https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 
 ##EXTINF:-1 tvg-id="greenentertainment.pk@SD" tvg-logo="" group-title="🎭 Entertainment",Green Entertainment 🇵🇰
 ## এখানে লিংক বসান
 
-#EXTINF:-1 tvg-id="humsitaray.pk@SD" tvg-logo="" group-title="🎭 Entertainment",HUM Sitaray 🇵🇰
+#EXTINF:-1 tvg-id="HumSitaray.pk@SD" tvg-logo="" group-title="🎭 Entertainment",HUM Sitaray 🇵🇰
 https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
 
-#EXTINF:-1 tvg-id="sony_entertainmaint_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" group-title="🎭 Entertainment",Sony Entertainment Television HD (1080p) 🇮🇳
+#EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" group-title="🎭 Entertainment",Sony Entertainment Television HD (1080p) 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 
-#EXTINF:-1 tvg-id="sony_sab_hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sab.png" group-title="🎭 Entertainment",Sony SAB
+#EXTINF:-1 tvg-id="SonySAB.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sab.png" group-title="🎭 Entertainment",Sony SAB 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
 
-#EXTINF:-1 tvg-id="52" tvg-logo="https://i.postimg.cc/05cgH36Q/Zee-TV.jpg" group-title="🎭 Entertainment",ZEE TV HD
+#EXTINF:-1 tvg-id="ZeeTV.in@HD" tvg-logo="https://i.postimg.cc/05cgH36Q/Zee-TV.jpg" group-title="🎭 Entertainment",ZEE TV HD 🇮🇳
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ZeeAnmol.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-anmol.png" group-title="🎭 Entertainment",Zee Anmol
+#EXTINF:-1 tvg-id="ZeeAnmol.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-anmol.png" group-title="🎭 Entertainment",Zee Anmol 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 
-#EXTINF:-1 tvg-id="AamarBangla.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" group-title="🎬 Movies",Amar Bangla
+#EXTINF:-1 tvg-id="AmarBangla.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" group-title="🎬 Movies",Amar Bangla 🇮🇳
 http://115.187.41.216:8080/hls/amarbangla/index.m3u8
 
-#EXTINF:-1 tvg-id="AmarBanglaDigital.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" group-title="🎬 Movies",Amar Bangla Digital
+#EXTINF:-1 tvg-id="AmarBanglaDigital.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" group-title="🎬 Movies",Amar Bangla Digital 🇮🇳
 http://115.187.41.216:8080/hls/amardigital/index.m3u8
 
-#EXTINF:-1 tvg-id="BPrimeBangla.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" group-title="🎬 Movies",B Prime Bangla
+#EXTINF:-1 tvg-id="BPrimeBangla.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" group-title="🎬 Movies",B Prime Bangla 🇮🇳
 https://ranacable.duckdns.org/Bprimebangla/index.m3u8
 
-#EXTINF:-1 tvg-id="BanglaPlus.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png" group-title="🎬 Movies",Bangla Plus
+#EXTINF:-1 tvg-id="BanglaPlus.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png" group-title="🎬 Movies",Bangla Plus 🇮🇳
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
-#EXTINF:-1 tvg-id="51" tvg-logo="https://i.postimg.cc/ncSJM5px/And-Picture.jpg" group-title="🎬 Movies",&PICTURES HD
+#EXTINF:-1 tvg-id="AndPictures.in@HD" tvg-logo="https://i.postimg.cc/ncSJM5px/And-Picture.jpg" group-title="🎬 Movies",&Pictures HD 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🎬 Movies",Action Hollywood Movies
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="hbosignature.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png" group-title="🎬 Movies",HBO Signature
+#EXTINF:-1 tvg-id="HBOSignature.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png" group-title="🎬 Movies",HBO Signature 🇺🇸
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00%3A1A%3A79%3A07%3A07%3A43
 
-#EXTINF:-1 tvg-id="RojaMovies.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-movies.png" group-title="🎬 Movies",Roja Movies
+#EXTINF:-1 tvg-id="RojaMovies.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-movies.png" group-title="🎬 Movies",Roja Movies 🇮🇳
 https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
 
-#EXTINF:-1 tvg-id="sony_max_2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="Indian Movies",Sony Max 2
+#EXTINF:-1 tvg-id="SonyMax2.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="Indian Movies",Sony Max 2 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 
-#EXTINF:-1 tvg-id="sony_pix_hd" tvg-logo="logos/sony-pix-hd.png" group-title="🎬 Movies",Sony Pix HD
+#EXTINF:-1 tvg-id="SonyPix.in@HD" tvg-logo="logos/sony-pix-hd.png" group-title="🎬 Movies",Sony Pix HD 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 
-#EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select
+#EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select 🇮🇳
 https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 
 #EXTINF:-1 tvg-id="atnnews.bd@SD" tvg-logo="" group-title="📰 News",ATN News 🇧🇩
@@ -156,31 +154,25 @@ https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
 
-#EXTINF:-1 tvg-id="FOXLiveNow.us" tvg-logo="https://graph.facebook.com/livenowfox/picture?width=200&height=200" group-title="📰 News",FOX Live Now 🇺🇸
-https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="cmctv.in@SD" tvg-logo="" group-title="🎵 Music",CMC TV 🇮🇳
-https://stream.cmctv.hr:49998/cmc/live.m3u8
 
-#EXTINF:-1 tvg-id="JhankarTV.ca" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png" group-title="🎵 Music",Jhankar TV
+#EXTINF:-1 tvg-id="JhankarTV.ca" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png" group-title="🎵 Music",Jhankar TV 🇨🇦
 https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
 
-#EXTINF:-1 tvg-id="M20Music.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m20-music.png" group-title="🎵 Music",M20 Music
+#EXTINF:-1 tvg-id="M20Music.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m20-music.png" group-title="🎵 Music",M20 Music 🇺🇸
 https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/chunklist_b1064000.m3u8
 
-#EXTINF:-1 tvg-id="MONTVBangla.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mon-bangla-4a53249503.png" group-title="🎵 Music",Mon Bangla
+#EXTINF:-1 tvg-id="MonTVBangla.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mon-bangla-4a53249503.png" group-title="🎵 Music",Mon Bangla 🇮🇳
 http://115.187.41.216:8080/hls/montvbangla/index.m3u
 
 #EXTINF:-1 tvg-id="MusicBangla.bd@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-bangla.png" group-title="🎵 Music",Music Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Boni-Records.com.us" tvg-logo="http://media.boni-records.com/logo.png" group-title="🎵 Music",Music Channel 🇺🇸
-http://media.boni-records.com/index.m3u8
 
-#EXTINF:-1 tvg-id="bdf309a5-d732-45d8-989a-5ad5defd0224" tvg-logo="https://s3.aynaott.com/storage/c4f27e64c99b50629e7021b99ac9387a" group-title="🎵 Music",PowerTurk TV (720p) 🇹🇷
+#EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" tvg-logo="https://s3.aynaott.com/storage/c4f27e64c99b50629e7021b99ac9387a" group-title="🎵 Music",PowerTurk TV (720p) 🇹🇷
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="sunmusic.in@SD" tvg-logo="" group-title="🎵 Music",Sun Music 🇮🇳
+#EXTINF:-1 tvg-id="SunMusic.in@SD" tvg-logo="" group-title="🎵 Music",Sun Music 🇮🇳
 https://hls.sunmusic.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="XITEHits.nl@UK" tvg-logo="https://i.imgur.com/N51Rp7E.png" group-title="🎵 Music",XITE Hits UK (1080p) 🇬🇧
@@ -191,10 +183,10 @@ https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg012
 https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
 
 
-#EXTINF:-1 tvg-id="Wild Flix" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wild_flix_hindi.png" group-title="🔬 Documentary & Science",Wild Flix Hindi
+#EXTINF:-1 tvg-id="custom.wildflixhindi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wild_flix_hindi.png" group-title="🔬 Documentary & Science",Wild Flix Hindi 🇮🇳
 https://cc-qgrxgp51645lw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qgrxgp51645lw/IQJW/WBD/WildFlix_IN/WildFlix_IN.m3u8
 
-#EXTINF:-1 tvg-id="WildPlanet.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wild-planet.png" group-title="🔬 Documentary & Science",Wild Planet
+#EXTINF:-1 tvg-id="WildPlanet.uk" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wild-planet.png" group-title="🔬 Documentary & Science",Wild Planet 🇬🇧
 https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8
 
 #EXTINF:-1 tvg-id="custom.bdix.4k-travel-us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4k-travel.png" group-title="🍳 Lifestyle",4K Travel
@@ -206,7 +198,7 @@ https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_CLIENT_SECTION=ftv_secrets&AV_CONTENT_GENRE=fashion+and+lifestyle&content_livestream=1
 
 
-#EXTINF:-1 tvg-id="64305451fc3be5947773c339-6aaa2279083227098739435f" tvg-logo="https://provider-static.plex.tv/epg/cms/production/89e028d4-8ec3-4060-973e-e575ecada2c6/NOMAD_Logo_AllWhiteRDX.png" group-title="🍳 Lifestyle",Nomad Travel 🇬🇧
+#EXTINF:-1 tvg-id="custom.nomadtravel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/89e028d4-8ec3-4060-973e-e575ecada2c6/NOMAD_Logo_AllWhiteRDX.png" group-title="🍳 Lifestyle",Nomad Travel 🇬🇧
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6aaa2279083227098739435f/?X-Plex-Token=5HDYSdausrhknGtrC9Ui
 
 
@@ -226,41 +218,41 @@ https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 ##EXTINF:-1 tvg-id="Eurosport1.hu" tvg-logo="https://files.cdn.magio.tv/tv_logos/eurosport-1-hd.png" group-title="⚽ Sports",EuroSport1 🇭🇺
 ## এখানে লিংক বসান
 
-#EXTINF:-1 tvg-id="sonyten1.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports.png" group-title="⚽ Sports",FOX Sports
+#EXTINF:-1 tvg-id="custom.foxsports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports.png" group-title="⚽ Sports",FOX Sports
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
 
-#EXTINF:-1 tvg-id="mrtvsports.in@SD" tvg-logo="" group-title="⚽ Sports",MRTV Sports [Not 24/7] 🇲🇲
+#EXTINF:-1 tvg-id="MRTVSports.mm@SD" tvg-logo="" group-title="⚽ Sports",MRTV Sports [Not 24/7] 🇲🇲
 https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 
 
 
-#EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" group-title="⚽ Sports",Sony Sports Ten 1
+#EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" group-title="⚽ Sports",Sony Sports Ten 1 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 
-#EXTINF:-1 tvg-id="SonySportsTen2.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-2.png" group-title="⚽ Sports",Sony Sports Ten 2
+#EXTINF:-1 tvg-id="SonySportsTen2.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-2.png" group-title="⚽ Sports",Sony Sports Ten 2 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 
-#EXTINF:-1 tvg-id="SonySportsTen3.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-3-hindi.png" group-title="⚽ Sports",Sony Sports Ten 3
+#EXTINF:-1 tvg-id="SonySportsTen3.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-3-hindi.png" group-title="⚽ Sports",Sony Sports Ten 3 🇮🇳
 http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
 
 ##EXTINF:-1 tvg-id="StarSports1Hindi.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" group-title="⚽ Sports",Star Sports 1 Hindi
 https://starsportshindiii.pages.dev/index.m3u8
 
-#EXTINF:-1 tvg-id="custom.tencricket" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-cricket.png" group-title="⚽ Sports",Ten Cricket
+#EXTINF:-1 tvg-id="TenCricket.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-cricket.png" group-title="⚽ Sports",Ten Cricket 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 
-#EXTINF:-1 tvg-id="TenSports.pk" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="⚽ Sports",Ten Sports
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="⚽ Sports",Ten Sports 🇵🇰
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 
 
-#EXTINF:-1 tvg-id="DisneyChannelHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hd_hindi.png" group-title="🧸 Kids",Disney Channel HD Hindi
+#EXTINF:-1 tvg-id="DisneyChannel.in@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hd_hindi.png" group-title="🧸 Kids",Disney Channel HD Hindi 🇮🇳
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
 
 
-#EXTINF:-1 tvg-id="SonyYay.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="🧸 Kids",Sony Yay! (1080p) 🇮🇳
+#EXTINF:-1 tvg-id="SonyYay.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="🧸 Kids",Sony Yay! (1080p) 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 
-#EXTINF:-1 tvg-id="aryqtv.pk@SD" tvg-logo="" group-title="🕌 Religious",ARY Qtv 🇵🇰
+#EXTINF:-1 tvg-id="ARYQTV.pk@SD" tvg-logo="" group-title="🕌 Religious",ARY Qtv 🇵🇰
 https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_1080p.m3u8
 
 #EXTINF:-1 tvg-id="deentv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deen_tv_bangla.png" group-title="🕌 Religious",Deen TV Bangla
@@ -272,14 +264,12 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="IslamicTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/islamic_tv.png" group-title="🕌 Religious",Islamic TV
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
 
-#EXTINF:-1 tvg-id="MakkahLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_live.png" group-title="🕌 Religious",Makkah Live
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_live.png" group-title="🕌 Religious",Makkah Live 🇸🇦
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
 
-#EXTINF:-1 tvg-id="MedinaLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/medina_live.png" group-title="🕌 Religious",Madinah Live
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="SaudiQuranTV.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png" group-title="🕌 Religious",Saudi Quran TV
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png" group-title="🕌 Religious",Saudi Quran TV 🇸🇦
 http://m.live.net.sa:1935/live/quran/playlist.m3u8
 
 # ============================================================

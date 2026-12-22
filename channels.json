@@ -91,9 +91,9 @@
    "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png"
   },
   {
-   "name": "COLORS BANGLA",
+   "name": "Colors Bangla 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "COLORS BANGLA",
+   "tvg_id": "ColorsBangla.in@SD",
    "logo": "https://i.postimg.cc/cH7jwYcT/COLORS-BANGLA.webp"
   },
   {
@@ -157,7 +157,7 @@
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalsha-bangla-bd.png"
   },
   {
-   "name": "Khushboo Bangla",
+   "name": "Khushboo Bangla (720p) 🇮🇳",
    "group": "🎭 Entertainment",
    "tvg_id": "KhushbooBangla.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/khushboo-bangla.png"
@@ -207,8 +207,8 @@
   {
    "name": "R Plus (1080p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "RPlus.in",
-   "logo": ""
+   "tvg_id": "RPlus.in@SD",
+   "logo": "https://i.imgur.com/XUnWcZF.png"
   },
   {
    "name": "Rajdhani TV SD (1080p) 🇧🇩",
@@ -235,40 +235,40 @@
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sa-tv.png"
   },
   {
-   "name": "STAR JALSHA",
+   "name": "Star Jalsha HD (720p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "58",
+   "tvg_id": "StarJalsha.in@HD",
    "logo": "https://i.postimg.cc/XYZzxt83/STAR-JALSHA.png"
   },
   {
    "name": "Sony Aath (1080p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "SonyAath.in",
-   "logo": ""
+   "tvg_id": "SonyAath.in@SD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png"
   },
   {
    "name": "Sun Bangla 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "SunBangla",
+   "tvg_id": "SunBangla.in@SD",
    "logo": ""
   },
   {
-   "name": "ZEE BANGLA",
+   "name": "Zee Bangla HD (720p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "59",
+   "tvg_id": "ZeeBangla.in@HD",
    "logo": "https://i.postimg.cc/FFZ8Kyz4/ZEE-BANGLA.jpg"
   },
   {
-   "name": "&TV",
+   "name": "&TV International (1080p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "AndTV.in@SD",
+   "tvg_id": "AndTV.in@International",
    "logo": "logos/tv.png"
   },
   {
-   "name": "A-Plus TV 🇵🇰",
+   "name": "A-Plus TV (576p) 🇵🇰",
    "group": "🎭 Entertainment",
-   "tvg_id": "APlusTV.pk@2",
-   "logo": ""
+   "tvg_id": "APlusTV.pk@SD",
+   "logo": "https://i.imgur.com/uu0UJme.png"
   },
   {
    "name": "Aathavan TV (720p) 🇬🇧",
@@ -303,7 +303,7 @@
   {
    "name": "Ary Digital 🇵🇰",
    "group": "🎭 Entertainment",
-   "tvg_id": "arydigital.pk@SD",
+   "tvg_id": "ARYDigital.pk@SD",
    "logo": ""
   },
   {
@@ -319,10 +319,10 @@
    "logo": "https://i.imgur.com/du9iZ0s.png"
   },
   {
-   "name": "BBC First 🇬🇧",
+   "name": "BBC First Turkiye 🇹🇷",
    "group": "🎭 Entertainment",
    "tvg_id": "BBCFirst.uk@Turkiye",
-   "logo": ""
+   "logo": "https://i.imgur.com/UBoBYUI.png"
   },
   {
    "name": "Belgorod 24 (1080p) 🇷🇺",
@@ -331,10 +331,10 @@
    "logo": "https://i.imgur.com/EEirvyx.png"
   },
   {
-   "name": "Bol Entertainment 🇵🇰",
+   "name": "Bol Entertainment HD (720p) 🇵🇰",
    "group": "🎭 Entertainment",
-   "tvg_id": "bolentertainment.pk@SD",
-   "logo": ""
+   "tvg_id": "BolEntertainment.pk@HD",
+   "logo": "https://i.imgur.com/eajSRFo.png"
   },
   {
    "name": "Bollywood Masala (1080p) 🇮🇳",
@@ -349,9 +349,9 @@
    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png"
   },
   {
-   "name": "Channel 5 (Russia) (576p) 🇷🇺",
+   "name": "Channel 5 International (576i) 🇷🇺",
    "group": "🎭 Entertainment",
-   "tvg_id": "Channel5.ru@SD",
+   "tvg_id": "Channel5International.ru@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png"
   },
   {
@@ -367,7 +367,7 @@
    "logo": "https://i.imgur.com/OA9hm6e.png"
   },
   {
-   "name": "Channel One (Russia) Europa (480p) 🇷🇺",
+   "name": "Channel One (Russia) Europa (1080p) 🇷🇺",
    "group": "🎭 Entertainment",
    "tvg_id": "ChannelOne.ru@Europa",
    "logo": "https://i.imgur.com/RUSX0rX.png"
@@ -403,15 +403,15 @@
    "logo": "https://i.imgur.com/LjNFTdC.png"
   },
   {
-   "name": "Colors Rishtey",
+   "name": "Colors Rishtey Americas (396p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "ColorsRishteyAmericas.in",
+   "tvg_id": "ColorsRishteyAmericas.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-rishtey.png"
   },
   {
-   "name": "Colors Super",
+   "name": "Colors Super (396p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "ColorsSuper.in",
+   "tvg_id": "ColorsSuper.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-super-146c14b1.png"
   },
   {
@@ -439,10 +439,10 @@
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png"
   },
   {
-   "name": "DD Assam 🇮🇳",
+   "name": "DD Assam (576p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "ddassam.in@SD",
-   "logo": ""
+   "tvg_id": "DDAssam.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/s142777_ld_h15_aa.png?lock=720x540"
   },
   {
    "name": "Desi Channel (1080p) 🇮🇳",
@@ -475,16 +475,16 @@
    "logo": "https://static.elektamedia.com/ch/entf.png"
   },
   {
-   "name": "Epic Bharat (1080p) 🇮🇳",
+   "name": "Epic Bharat (576p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "EpicBharat.in",
-   "logo": ""
+   "tvg_id": "EpicBharat.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png?lock=720x540"
   },
   {
-   "name": "Epic TV (1080p) 🇮🇳",
+   "name": "Epic TV Digital (1080p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "EpicTV.in",
-   "logo": ""
+   "tvg_id": "EpicTV.in@Digital",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_EPIC/images/LOGO_HD/image.png"
   },
   {
    "name": "Epic Crimes (1080p) 🇮🇳",
@@ -543,7 +543,7 @@
   {
    "name": "HUM Sitaray 🇵🇰",
    "group": "🎭 Entertainment",
-   "tvg_id": "humsitaray.pk@SD",
+   "tvg_id": "HumSitaray.pk@SD",
    "logo": ""
   },
   {
@@ -573,8 +573,8 @@
   {
    "name": "KTV Arabe (1080p) 🇰🇼",
    "group": "🎭 Entertainment",
-   "tvg_id": "KTVArabe.kw",
-   "logo": ""
+   "tvg_id": "KTVArabe.kw@SD",
+   "logo": "https://i.imgur.com/jg3VAxO.png"
   },
   {
    "name": "Mahaa Max (1080p)",
@@ -667,10 +667,10 @@
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png"
   },
   {
-   "name": "PMI TV (720p) 🇵🇰",
+   "name": "PMI TV (720p) [Not 24/7] 🇵🇰",
    "group": "🎭 Entertainment",
-   "tvg_id": "PMITV.pk",
-   "logo": ""
+   "tvg_id": "PMITV.pk@SD",
+   "logo": "https://i.imgur.com/SfyCwXj.png"
   },
   {
    "name": "PTC Punjabi Gold (1080p) 🇮🇳",
@@ -693,20 +693,20 @@
   {
    "name": "Rai 1 (1080p) 🇮🇹",
    "group": "🎭 Entertainment",
-   "tvg_id": "Rai1.it",
-   "logo": ""
+   "tvg_id": "Rai1.it@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png"
   },
   {
-   "name": "Rai 2 (720p) 🇮🇹",
+   "name": "Rai 2 (1080p) 🇮🇹",
    "group": "🎭 Entertainment",
-   "tvg_id": "Rai2.it",
-   "logo": ""
+   "tvg_id": "Rai2.it@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png"
   },
   {
-   "name": "Rai 3 (408p) 🇮🇹",
+   "name": "Rai 3 (1080p) 🇮🇹",
    "group": "🎭 Entertainment",
-   "tvg_id": "Rai3.it",
-   "logo": ""
+   "tvg_id": "Rai3.it@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png"
   },
   {
    "name": "Rai Premium 🇮🇹",
@@ -717,8 +717,8 @@
   {
    "name": "Raj TV (1080p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "RajTV.in",
-   "logo": ""
+   "tvg_id": "RajTV.in@SD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_TV/images/LOGO_HD/image.png"
   },
   {
    "name": "Rossiya 1 Vainah (576i) 🇷🇺",
@@ -735,8 +735,8 @@
   {
    "name": "Shemaroo Marathi Bana (720p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "ShemarooMarathiBana.in",
-   "logo": ""
+   "tvg_id": "ShemarooMarathiBana.in@SD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA/images/LOGO_HD/image.png"
   },
   {
    "name": "Shemaroo TV (720p) 🇮🇳",
@@ -763,15 +763,15 @@
    "logo": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540"
   },
   {
-   "name": "Sony KAL",
+   "name": "Sony KAL Hindi (1080p) 🇺🇸",
    "group": "🎭 Entertainment",
-   "tvg_id": "SonyKALHindi.us",
+   "tvg_id": "SonyKALHindi.us@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-kal.png"
   },
   {
-   "name": "Sony SAB",
+   "name": "Sony SAB 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "sony_sab_hd",
+   "tvg_id": "SonySAB.in@HD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sab.png"
   },
   {
@@ -781,27 +781,21 @@
    "logo": "https://i.imgur.com/6NUpxhr.png"
   },
   {
-   "name": "STAR PLUS",
-   "group": "🎭 Entertainment",
-   "tvg_id": "53",
-   "logo": "https://i.postimg.cc/B64ymc43/Star-Plus.jpg"
-  },
-  {
    "name": "StarPlus (United Kingdom) (576p) 🇬🇧",
    "group": "🎭 Entertainment",
    "tvg_id": "StarPlus.uk@SD",
    "logo": "https://i.imgur.com/xWxNy3L.png"
   },
   {
-   "name": "Star Vijay",
+   "name": "Star Vijay UK (396p) 🇬🇧",
    "group": "🎭 Entertainment",
-   "tvg_id": "StarVijay.in",
+   "tvg_id": "StarVijay.in@UK",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-vijay-576p.png"
   },
   {
-   "name": "Studio Yuva",
+   "name": "Studio Yuva (576p) 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "StudioYuva.in",
+   "tvg_id": "StudioYuva.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/studio-yuva.png"
   },
   {
@@ -817,15 +811,15 @@
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/teluguone.png"
   },
   {
-   "name": "ZEE TV HD",
+   "name": "ZEE TV HD 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "52",
+   "tvg_id": "ZeeTV.in@HD",
    "logo": "https://i.postimg.cc/05cgH36Q/Zee-TV.jpg"
   },
   {
-   "name": "Zee Anmol",
+   "name": "Zee Anmol 🇮🇳",
    "group": "🎭 Entertainment",
-   "tvg_id": "ZeeAnmol.in",
+   "tvg_id": "ZeeAnmol.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-anmol.png"
   },
   {
@@ -853,13 +847,13 @@
    "logo": "https://i.imgur.com/4PAcpfM.png"
   },
   {
-   "name": "Amar Bangla",
+   "name": "Amar Bangla 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "AamarBangla.in",
+   "tvg_id": "AmarBangla.in",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png"
   },
   {
-   "name": "Amar Bangla Digital",
+   "name": "Amar Bangla Digital 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "AmarBanglaDigital.in",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png"
@@ -871,13 +865,13 @@
    "logo": ""
   },
   {
-   "name": "B Prime Bangla",
+   "name": "B Prime Bangla 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "BPrimeBangla.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png"
   },
   {
-   "name": "Bangla Plus",
+   "name": "Bangla Plus 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "BanglaPlus.in",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png"
@@ -889,7 +883,7 @@
    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681"
   },
   {
-   "name": "R Plus Gold",
+   "name": "R Plus Gold (1080p) 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "RPlusGold.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/r-plus-gold.png"
@@ -907,9 +901,9 @@
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png"
   },
   {
-   "name": "&PICTURES HD",
+   "name": "&Pictures HD 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "51",
+   "tvg_id": "AndPictures.in@HD",
    "logo": "https://i.postimg.cc/ncSJM5px/And-Picture.jpg"
   },
   {
@@ -937,7 +931,7 @@
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LOGO_HD/image.png"
   },
   {
-   "name": "All Time Movies",
+   "name": "All Time Movies (576p) 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "AllTimeMovies.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/all-time-movies.png"
@@ -955,9 +949,9 @@
    "logo": "https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png"
   },
   {
-   "name": "Asianet Cinema (576p) 🇮🇳",
+   "name": "Asianet Movies (396p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "AsianetCinema.in@SD",
+   "tvg_id": "AsianetMovies.in@SD",
    "logo": "https://i.imgur.com/cps67hs.png"
   },
   {
@@ -1003,19 +997,19 @@
    "logo": "https://i.imgur.com/NwOQUDp.png"
   },
   {
-   "name": "B4U Kadak (1080p) 🇮🇳",
+   "name": "B4U Kadak (576p) 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "B4UKadak.in@SD",
    "logo": "https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540"
   },
   {
-   "name": "B4U Movies (1080p) 🇮🇳",
+   "name": "B4U Movies (576p) 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "B4UMovies.in@India",
    "logo": "https://i.imgur.com/M9kMFJl.png"
   },
   {
-   "name": "Bhojpuri Cinema (720p) 🇮🇳",
+   "name": "Bhojpuri Cinema (1080p) 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "BhojpuriCinema.in@SD",
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png"
@@ -1051,15 +1045,15 @@
    "logo": "https://i.imgur.com/fewPTFE.png"
   },
   {
-   "name": "Epic Bhojpuri (1080p) 🇮🇳",
+   "name": "Epic Bhojpuri (576p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "EpicBhojpuri.in",
+   "tvg_id": "EpicBhojpuri.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epic-bhojpuri.png"
   },
   {
-   "name": "Epic Bhojpuri Digital",
+   "name": "Epic Bhojpuri Digital (1080p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "EpicBhojpuriDigital.in",
+   "tvg_id": "EpicBhojpuri.in@Digital",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epic-bhojpuri.png"
   },
   {
@@ -1101,8 +1095,8 @@
   {
    "name": "Goldmines (576p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "Goldmines.in",
-   "logo": ""
+   "tvg_id": "Goldmines.in@SD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png"
   },
   {
    "name": "Goldmines Action (576p) 🇮🇳",
@@ -1165,13 +1159,13 @@
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_hits.png"
   },
   {
-   "name": "HBO Signature",
+   "name": "HBO Signature 🇺🇸",
    "group": "🎬 Movies",
-   "tvg_id": "hbosignature.us",
+   "tvg_id": "HBOSignature.us@SD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png"
   },
   {
-   "name": "Cinemax Asia HD",
+   "name": "Cinemax Asia HD (1080p) 🇸🇬",
    "group": "🎬 Movies",
    "tvg_id": "CinemaxAsia.sg@HD",
    "logo": "https://i.imgur.com/c8crJfA.png"
@@ -1233,8 +1227,8 @@
   {
    "name": "Manoranjan Movies (576p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "ManoranjanMovies.in",
-   "logo": ""
+   "tvg_id": "ManoranjanMovies.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540"
   },
   {
    "name": "MBC Bollywood 🇦🇪",
@@ -1273,10 +1267,10 @@
    "logo": "https://i.imgur.com/NIVhISa.png"
   },
   {
-   "name": "Movies Now (576p) 🇮🇳",
+   "name": "Movies Now HD (576p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "MoviesNow.in",
-   "logo": ""
+   "tvg_id": "MoviesNow.in@HD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png"
   },
   {
    "name": "Movies Thriller (1080p) 🇸🇦",
@@ -1321,21 +1315,21 @@
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS/images/LOGO_HD/image.png"
   },
   {
-   "name": "Roja Movies",
+   "name": "Roja Movies 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "RojaMovies.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-movies.png"
   },
   {
-   "name": "SONY MAX HD",
+   "name": "Sony Max (720p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "50",
+   "tvg_id": "SonyMax.in@SD",
    "logo": "https://i.postimg.cc/vZmZNfHd/Sony-Max-HD.jpg"
   },
   {
-   "name": "Sony Max 2",
+   "name": "Sony Max 2 🇮🇳",
    "group": "Indian Movies",
-   "tvg_id": "sony_max_2",
+   "tvg_id": "SonyMax2.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png"
   },
   {
@@ -1357,9 +1351,9 @@
    "logo": "https://i.imgur.com/8sHuxxS.png"
   },
   {
-   "name": "Sony Pix HD",
+   "name": "Sony Pix HD 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "sony_pix_hd",
+   "tvg_id": "SonyPix.in@HD",
    "logo": "logos/sony-pix-hd.png"
   },
   {
@@ -1375,21 +1369,21 @@
    "logo": "https://i.imgur.com/XD1Tpet.png"
   },
   {
-   "name": "Star Maa Movies",
+   "name": "Star Maa Movies HD (720p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "StarMaaMovies.in@SD",
+   "tvg_id": "StarMaaMovies.in@HD",
    "logo": "logos/star-maa-movies.png"
   },
   {
-   "name": "STAR MOVIES HD",
+   "name": "Star Movies Middle East (720p) 🇦🇪",
    "group": "🎬 Movies",
-   "tvg_id": "54",
+   "tvg_id": "StarMoviesMiddleEast.ae@SD",
    "logo": "https://i.postimg.cc/SQZ5GM52/Star-Movies.jpg"
   },
   {
-   "name": "Star Movies Select",
+   "name": "Star Movies Select 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "StarMoviesSelect.in",
+   "tvg_id": "StarMoviesSelect.in@HD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png"
   },
   {
@@ -1417,9 +1411,9 @@
    "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400"
   },
   {
-   "name": "Zee Action",
+   "name": "Zee Action (576p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "ZeeAction.in",
+   "tvg_id": "ZeeAction.in@SD",
    "logo": "logos/zee-action.png"
   },
   {
@@ -1429,15 +1423,15 @@
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png"
   },
   {
-   "name": "Zee Cine Classic 🇮🇳",
+   "name": "Zee Cine Classic (1080p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "IN21000014R",
+   "tvg_id": "ZeeCineClassic.in@SD",
    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN21000014R_20261026T044106SQUARE.png"
   },
   {
-   "name": "Zee South Flix 🇮🇳",
+   "name": "Zee South Flix (1080p) 🇮🇳",
    "group": "🎬 Movies",
-   "tvg_id": "IN2100005T2",
+   "tvg_id": "ZeeSouthFlix.in@HD",
    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100005T2_20260623T013351SQUARE.png"
   },
   {
@@ -1495,7 +1489,7 @@
    "logo": ""
   },
   {
-   "name": "KTV Bangla",
+   "name": "KTV Bangla (1080p) 🇮🇳",
    "group": "📰 News",
    "tvg_id": "KTVBangla.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ktv-bangla.png"
@@ -1531,10 +1525,10 @@
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png"
   },
   {
-   "name": "ABN News (360p) 🇵🇰",
+   "name": "ABN News (1080p) 🇵🇰",
    "group": "📰 News",
-   "tvg_id": "ABNNews.pk@1",
-   "logo": ""
+   "tvg_id": "ABNNews.pk@SD",
+   "logo": "https://i.imgur.com/R7BThkR.jpeg"
   },
   {
    "name": "ABP Asmita (1080p) 🇮🇳",
@@ -1563,8 +1557,8 @@
   {
    "name": "ARY News 🇵🇰",
    "group": "📰 News",
-   "tvg_id": "arynews.pk@SD",
-   "logo": ""
+   "tvg_id": "ARYNews.pk@SD",
+   "logo": "https://i.imgur.com/R4KtTbJ.jpg"
   },
   {
    "name": "BBC News South Asia (720p)",
@@ -1587,7 +1581,7 @@
   {
    "name": "CBS News 24/7 (720p) 🇺🇸",
    "group": "📰 News",
-   "tvg_id": "CBSNews247.us@SD",
+   "tvg_id": "CBSNews.us",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png"
   },
   {
@@ -1597,15 +1591,15 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png"
   },
   {
-   "name": "CNBC TV18 🇮🇳",
+   "name": "CNBC TV18 (1080p) 🇮🇳",
    "group": "📰 News",
-   "tvg_id": "INBD1300008ZY",
+   "tvg_id": "CNBCTV18.in@SD",
    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD1300008ZY_20260623T014642SQUARE.png"
   },
   {
-   "name": "CNN (720p) 🇺🇸",
+   "name": "CNN International (1080p) 🇺🇸",
    "group": "📰 News",
-   "tvg_id": "CNN.us@SD",
+   "tvg_id": "CNNInternational.us@Europe",
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png"
   },
   {
@@ -1615,9 +1609,9 @@
    "logo": "https://i.imgur.com/8MRNFb9.png"
   },
   {
-   "name": "Euronews 🇬🇧",
+   "name": "Euronews (720p) 🇵🇱",
    "group": "📰 News",
-   "tvg_id": "64305451fc3be5947773c339-60089d90f682a3002c348299",
+   "tvg_id": "Euronews.pl@FAST",
    "logo": "https://provider-static.plex.tv/epg/cms/production/4d63af64-c260-4f5f-aac1-240aeaa36e90/Plex-WURL_Euronews-Logos_EN_-_astrid_collomb.png"
   },
   {
@@ -1627,9 +1621,9 @@
    "logo": "https://graph.facebook.com/livenowfox/picture?width=200&height=200"
   },
   {
-   "name": "FRANCE 24 FAST 🇬🇧",
+   "name": "France 24 English (1080p) 🇫🇷",
    "group": "📰 News",
-   "tvg_id": "GBBD1100002L5",
+   "tvg_id": "France24.fr@English",
    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100002L5_20250107T030646SQUARE.png"
   },
   {
@@ -1705,9 +1699,9 @@
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD/images/LOGO_HD/image.png"
   },
   {
-   "name": "TRT World 🇬🇧",
+   "name": "TRT World (1080p) 🇹🇷",
    "group": "📰 News",
-   "tvg_id": "TRTWorld.tr",
+   "tvg_id": "TRTWorld.tr@HD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/500px-TRT_World.svg.png"
   },
   {
@@ -1779,8 +1773,8 @@
   {
    "name": "9XM (1080p) 🇮🇳",
    "group": "🎵 Music",
-   "tvg_id": "9XM.in",
-   "logo": ""
+   "tvg_id": "9XM.in@SD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png"
   },
   {
    "name": "360TuneBox (1080p) 🇳🇱",
@@ -1801,7 +1795,7 @@
    "logo": "https://i.imgur.com/yj8RNnG.png"
   },
   {
-   "name": "B4U Music (1080p) 🇮🇳",
+   "name": "B4U Music (576p) 🇮🇳",
    "group": "🎵 Music",
    "tvg_id": "B4UMusic.in@India",
    "logo": "https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540"
@@ -1855,10 +1849,10 @@
    "logo": "https://i.imgur.com/MyiA92q.png"
   },
   {
-   "name": "CMC TV 🇮🇳",
+   "name": "CMC TV (1080p) 🇭🇷",
    "group": "🎵 Music",
-   "tvg_id": "cmctv.in@SD",
-   "logo": ""
+   "tvg_id": "CMCTV.hr@SD",
+   "logo": "https://i.imgur.com/FCb7Ag2.png"
   },
   {
    "name": "DanceHits80 🇷🇺",
@@ -1879,16 +1873,16 @@
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png"
   },
   {
-   "name": "E 24 (576p) 🇮🇳",
+   "name": "E 24 (720p) 🇮🇳",
    "group": "🎭 Entertainment",
    "tvg_id": "E24.in@SD",
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png"
   },
   {
-   "name": "Epic Music (1080p) 🇮🇳",
+   "name": "Epic Music (576p) 🇮🇳",
    "group": "🎵 Music",
-   "tvg_id": "EpicMusic.in",
-   "logo": ""
+   "tvg_id": "EpicMusic.in@SD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png"
   },
   {
    "name": "Eska TV (1080p) 🇵🇱",
@@ -1927,7 +1921,7 @@
    "logo": "https://i.ibb.co/SwWjbPSv/hindi-hits-hd.png"
   },
   {
-   "name": "HTV (720p) 🇺🇸",
+   "name": "HTV (1080p) 🇺🇸",
    "group": "🎵 Music",
    "tvg_id": "HTV.us@SD",
    "logo": "https://i.imgur.com/NlKFNHS.png"
@@ -1951,7 +1945,7 @@
    "logo": "https://i.imgur.com/HWb5Iat.png"
   },
   {
-   "name": "Jhankar TV",
+   "name": "Jhankar TV 🇨🇦",
    "group": "🎵 Music",
    "tvg_id": "JhankarTV.ca",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png"
@@ -1969,13 +1963,13 @@
    "logo": "https://i.imgur.com/NKfVymH.png"
   },
   {
-   "name": "KN Music TV 🇬🇧",
+   "name": "KN Music TV (1080p) 🇬🇧",
    "group": "🎵 Music",
    "tvg_id": "KNMusicTV.az@SD",
    "logo": "https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png"
   },
   {
-   "name": "M20 Music",
+   "name": "M20 Music 🇺🇸",
    "group": "🎵 Music",
    "tvg_id": "M20Music.us",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m20-music.png"
@@ -1995,8 +1989,8 @@
   {
    "name": "Mh 1 Music (720p) 🇮🇳",
    "group": "🎵 Music",
-   "tvg_id": "Mh1Music.in",
-   "logo": ""
+   "tvg_id": "Mh1Music.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/s143539_ld_h15_aa.png?lock=720x540"
   },
   {
    "name": "Mi Musica Popular (1080p) 🇺🇸",
@@ -2005,25 +1999,25 @@
    "logo": "https://i.imgur.com/auW6Ve1.png"
   },
   {
-   "name": "Mon Bangla",
+   "name": "Mon Bangla 🇮🇳",
    "group": "🎵 Music",
-   "tvg_id": "MONTVBangla.in",
+   "tvg_id": "MonTVBangla.in@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mon-bangla-4a53249503.png"
   },
   {
-   "name": "MTV",
+   "name": "MTV (France) (720p) 🇫🇷",
    "group": "🎵 Music",
-   "tvg_id": "b4584eb3-f1da-4f1c-ac26-f547598ec2ed",
+   "tvg_id": "MTV.fr@SD",
    "logo": "https://s3.aynaott.com/storage/c0bfcdb40393eb5824907adaaa63a653"
   },
   {
-   "name": "MTV (396p)",
+   "name": "MTV (India) (396p) 🇮🇳",
    "group": "🎵 Music",
    "tvg_id": "MTV.in@SD",
    "logo": "https://i.imgur.com/3UByLqb.png"
   },
   {
-   "name": "MTV Live (720p) 🇺🇸",
+   "name": "MTV Live (1080p) 🇺🇸",
    "group": "🎵 Music",
    "tvg_id": "MTVLive.us@SD",
    "logo": "https://i.imgur.com/3UByLqb.png"
@@ -2203,7 +2197,7 @@
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Steelbird_Music.png"
   },
   {
-   "name": "Strana FM 🇷🇺",
+   "name": "Strana FM (720p) 🇷🇺",
    "group": "🎵 Music",
    "tvg_id": "StranaFM.ru@SD",
    "logo": "https://i.imgur.com/WsPlKJJ.png"
@@ -2217,7 +2211,7 @@
   {
    "name": "Sun Music 🇮🇳",
    "group": "🎵 Music",
-   "tvg_id": "sunmusic.in@SD",
+   "tvg_id": "SunMusic.in@SD",
    "logo": ""
   },
   {
@@ -2317,9 +2311,9 @@
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png"
   },
   {
-   "name": "Animal Planet (United States) (720p) 🇺🇸",
+   "name": "Animal Planet UK (720p) 🇬🇧",
    "group": "🔬 Documentary & Science",
-   "tvg_id": "AnimalPlanet.us@East",
+   "tvg_id": "AnimalPlanet.uk@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png"
   },
   {
@@ -2353,10 +2347,10 @@
    "logo": "https://i.imgur.com/IjtaG1m.png"
   },
   {
-   "name": "DD Kisan (720p) 🇮🇳",
+   "name": "DD Kisan (1080p) 🇮🇳",
    "group": "🔬 Documentary & Science",
-   "tvg_id": "DDKisan.in",
-   "logo": ""
+   "tvg_id": "DDKisan.in@SD",
+   "logo": "https://i.imgur.com/x56WJEa.png"
   },
   {
    "name": "Discovery Channel (Czech Republic) 🇨🇿",
@@ -2365,7 +2359,7 @@
    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956"
   },
   {
-   "name": "Discovery Science Latin America (720p) 🇺🇸",
+   "name": "Discovery Science Latin America (1080p) 🇺🇸",
    "group": "🔬 Documentary & Science",
    "tvg_id": "DiscoveryScienceLatinAmerica.us@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png"
@@ -2389,9 +2383,9 @@
    "logo": "https://i.imgur.com/x57klfS.png"
   },
   {
-   "name": "History Asia (720p) 🇺🇸",
+   "name": "History TV18 HD (1080p) 🇮🇳",
    "group": "🔬 Documentary & Science",
-   "tvg_id": "HistoryAsia.us@SD",
+   "tvg_id": "HistoryTV18.in@HD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"
   },
   {
@@ -2437,9 +2431,9 @@
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic.png"
   },
   {
-   "name": "National Geographic Latin America (1080p) 🇺🇸",
+   "name": "National Geographic (Mexico) (1080p) 🇲🇽",
    "group": "🔬 Documentary & Science",
-   "tvg_id": "NationalGeographicLatinAmerica.us@Panregional",
+   "tvg_id": "NationalGeographic.mx@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"
   },
   {
@@ -2497,15 +2491,15 @@
    "logo": "https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png"
   },
   {
-   "name": "Wild Flix Hindi",
+   "name": "Wild Flix Hindi 🇮🇳",
    "group": "🔬 Documentary & Science",
-   "tvg_id": "Wild Flix",
+   "tvg_id": "custom.wildflixhindi",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wild_flix_hindi.png"
   },
   {
-   "name": "Wild Planet",
+   "name": "Wild Planet 🇬🇧",
    "group": "🔬 Documentary & Science",
-   "tvg_id": "WildPlanet.us",
+   "tvg_id": "WildPlanet.uk",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wild-planet.png"
   },
   {
@@ -2569,10 +2563,10 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png"
   },
   {
-   "name": "FashionTV Paris L'Original 🇮🇳",
+   "name": "FashionTV Paris L'Original (1080p) 🇫🇷",
    "group": "🍳 Lifestyle",
-   "tvg_id": "fashiontvparisloriginal.in@SD",
-   "logo": ""
+   "tvg_id": "FashionTVParisLOriginal.fr@SD",
+   "logo": "https://i.imgur.com/GFTAN5Q.png"
   },
   {
    "name": "FashionTV Secrets (1080p) 🇫🇷",
@@ -2587,9 +2581,9 @@
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Food_Food.png"
   },
   {
-   "name": "Food Network (United States) (720p) 🇺🇸",
+   "name": "Food Network EMEA (720p) 🇺🇸",
    "group": "🍳 Lifestyle",
-   "tvg_id": "FoodNetwork.us@East",
+   "tvg_id": "FoodNetworkEMEA.us@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png"
   },
   {
@@ -2611,16 +2605,16 @@
    "logo": "https://i.imgur.com/1x6zYZr.png"
   },
   {
-   "name": "InTravel",
+   "name": "INTRAVEL (1080p) 🇳🇱",
    "group": "🍳 Lifestyle",
-   "tvg_id": "InTravel.in@HD",
+   "tvg_id": "INTRAVEL.nl@Philippines",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/intravel.png"
   },
   {
-   "name": "Masala TV 🇵🇰",
+   "name": "Masala TV (576p) 🇵🇰",
    "group": "🍳 Lifestyle",
-   "tvg_id": "MasalaTV.pk@1",
-   "logo": ""
+   "tvg_id": "MasalaTV.pk@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg"
   },
   {
    "name": "Master Chefs Academy TV (720p) 🇬🇧",
@@ -2631,13 +2625,13 @@
   {
    "name": "Nomad Travel 🇬🇧",
    "group": "🍳 Lifestyle",
-   "tvg_id": "64305451fc3be5947773c339-6aaa2279083227098739435f",
+   "tvg_id": "custom.nomadtravel",
    "logo": "https://provider-static.plex.tv/epg/cms/production/89e028d4-8ec3-4060-973e-e575ecada2c6/NOMAD_Logo_AllWhiteRDX.png"
   },
   {
-   "name": "Outdoor Channel (1080p) 🇺🇸",
+   "name": "Outdoor Channel HD (720p) 🇺🇸",
    "group": "🍳 Lifestyle",
-   "tvg_id": "OutdoorChannel.us@SD",
+   "tvg_id": "OutdoorChannel.us@HD",
    "logo": "https://i.imgur.com/Kh4MWaY.png"
   },
   {
@@ -2647,9 +2641,9 @@
    "logo": "https://www.cynopsis.com/wp-content/uploads/2018/02/outside-tv.png"
   },
   {
-   "name": "People are Awesome 🇮🇳",
+   "name": "People Are Awesome (1080p) 🇺🇸",
    "group": "🍳 Lifestyle",
-   "tvg_id": "INBA5100031R2",
+   "tvg_id": "PeopleAreAwesome.us@SD",
    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA5100031R2_20260623T012904SQUARE.png"
   },
   {
@@ -2695,10 +2689,10 @@
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-xp.png"
   },
   {
-   "name": "TV5Monde Style (1080p) 🇫🇷",
+   "name": "TV5Monde Style 🇫🇷",
    "group": "🍳 Lifestyle",
-   "tvg_id": "TV5MondeStyle.fr",
-   "logo": ""
+   "tvg_id": "TV5MondeStyle.fr@SD",
+   "logo": "https://i.imgur.com/cwC7Q2V.png"
   },
   {
    "name": "Vkus (576p) 🇷🇺",
@@ -2713,15 +2707,15 @@
    "logo": "https://i.imgur.com/9vvlJN9.png"
   },
   {
-   "name": "5Sport 4K 🇮🇱",
+   "name": "5Sport 4K (1080p) 🇮🇱",
    "group": "⚽ Sports",
    "tvg_id": "5Sport4K.il@SD",
    "logo": "https://i.imgur.com/Msfhpqd.png"
   },
   {
-   "name": "A Sports",
+   "name": "A Sports 🇵🇰",
    "group": "⚽ Sports",
-   "tvg_id": "ASports.sports",
+   "tvg_id": "ASports.pk",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_sports.png"
   },
   {
@@ -2749,19 +2743,19 @@
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png"
   },
   {
-   "name": "beIN Sports XTRA",
+   "name": "beIN SPORTS XTRA (1080p) 🇺🇸",
    "group": "⚽ Sports",
-   "tvg_id": "BeiNSportsExtra",
+   "tvg_id": "beINSPORTSXTRA.us@SD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_xtra.png"
   },
   {
-   "name": "beIN Sports Xtra 1",
+   "name": "beIN Sports Xtra 1 (1080p) 🇶🇦",
    "tvg_id": "beINSportsXtra1.qa@SD",
    "logo": "https://i.imgur.com/O9lTxQA.png",
    "group": "⚽ Sports"
   },
   {
-   "name": "beIN Sports Xtra 2",
+   "name": "beIN Sports Xtra 2 (1080p) 🇶🇦",
    "tvg_id": "beINSportsXtra2.qa@SD",
    "logo": "https://i.imgur.com/08Y2CW1.png",
    "group": "⚽ Sports"
@@ -2779,7 +2773,7 @@
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png"
   },
   {
-   "name": "ESPN2",
+   "name": "ESPN 2 HD (720p) 🇺🇸",
    "group": "⚽ Sports",
    "tvg_id": "ESPN2.us@HD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-2-united-states-7a4d2daafc.png"
@@ -2803,7 +2797,7 @@
    "logo": "https://i.imgur.com/olQJgm7.png"
   },
   {
-   "name": "Eurosport 1 Italy 🇮🇹",
+   "name": "Eurosport 1 Italy (720p) 🇮🇹",
    "group": "⚽ Sports",
    "tvg_id": "Eurosport1.fr@Italy",
    "logo": "https://i.imgur.com/olQJgm7.png"
@@ -2875,7 +2869,7 @@
    "logo": "https://i.imgur.com/f56dHgR.png"
   },
   {
-   "name": "Eurosport 2 UK 🇬🇧",
+   "name": "Eurosport 2 UK (540p) 🇬🇧",
    "group": "⚽ Sports",
    "tvg_id": "Eurosport2.fr@UK",
    "logo": "https://i.imgur.com/f56dHgR.png"
@@ -2901,13 +2895,13 @@
   {
    "name": "FOX Sports",
    "group": "⚽ Sports",
-   "tvg_id": "sonyten1.in",
+   "tvg_id": "custom.foxsports",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports.png"
   },
   {
-   "name": "Fox Sports 1",
+   "name": "Fox Sports 1 (720p) 🇺🇸",
    "group": "⚽ Sports",
-   "tvg_id": "FoxSports1.us",
+   "tvg_id": "FoxSports1.us@HD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports_1.png"
   },
   {
@@ -3013,13 +3007,13 @@
    "logo": "https://www.primaplay.ro/uploads/thumb/publisher/a8c4cd410038eab9d207fd2f15d4d1ce.png"
   },
   {
-   "name": "PTV Sports 🇵🇰",
+   "name": "PTV Sports (1080p) 🇵🇰",
    "group": "⚽ Sports",
-   "tvg_id": "ptvsports.pk@SD",
+   "tvg_id": "PTVSports.pk@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png"
   },
   {
-   "name": "RACER International",
+   "name": "RACER International (1080p) 🇵🇱",
    "group": "⚽ Sports",
    "tvg_id": "RACERInternational.pl@FAST",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/racer-international-523647751c.png"
@@ -3037,21 +3031,21 @@
    "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
   },
   {
-   "name": "Sony Sports Ten 1",
+   "name": "Sony Sports Ten 1 🇮🇳",
    "group": "⚽ Sports",
    "tvg_id": "SonySportsTen1.in@HD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png"
   },
   {
-   "name": "Sony Sports Ten 2",
+   "name": "Sony Sports Ten 2 🇮🇳",
    "group": "⚽ Sports",
    "tvg_id": "SonySportsTen2.in@HD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-2.png"
   },
   {
-   "name": "Sony Sports Ten 3",
+   "name": "Sony Sports Ten 3 🇮🇳",
    "group": "⚽ Sports",
-   "tvg_id": "SonySportsTen3.in",
+   "tvg_id": "SonySportsTen3.in@HD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-3-hindi.png"
   },
   {
@@ -3067,13 +3061,13 @@
    "logo": "https://i.imgur.com/SnZOiER.png"
   },
   {
-   "name": "Star Sports 1 Hindi",
+   "name": "Star Sports 1 Hindi 🇮🇳",
    "group": "⚽ Sports",
    "tvg_id": "StarSports1Hindi.in@HD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png"
   },
   {
-   "name": "T Sports (240p) 🇹🇭",
+   "name": "T Sports 7 (240p) 🇹🇭",
    "group": "⚽ Sports",
    "tvg_id": "TSports7.th@SD",
    "logo": "https://i.imgur.com/KyI0s5n.png"
@@ -3097,15 +3091,15 @@
    "logo": "https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png"
   },
   {
-   "name": "Ten Cricket",
+   "name": "Ten Cricket 🇮🇳",
    "group": "⚽ Sports",
-   "tvg_id": "custom.tencricket",
+   "tvg_id": "TenCricket.in",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-cricket.png"
   },
   {
-   "name": "Ten Sports",
+   "name": "Ten Sports 🇵🇰",
    "group": "⚽ Sports",
-   "tvg_id": "TenSports.pk",
+   "tvg_id": "TenSportsPakistan.pk@SD",
    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png"
   },
   {
@@ -3151,22 +3145,22 @@
    "logo": "https://i.imgur.com/lW3WIBD.png"
   },
   {
-   "name": "Cartoon Network 🇵🇰",
+   "name": "Cartoon Network Asia HD (720p) 🇸🇬",
    "group": "🧸 Kids",
-   "tvg_id": "CartoonNetwork.pk",
-   "logo": ""
+   "tvg_id": "CartoonNetworkAsia.sg@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
   },
   {
-   "name": "Cartoonito Asia (720p) 🇸🇬",
+   "name": "Cartoonito Asia HD (720p) 🇸🇬",
    "group": "🧸 Kids",
-   "tvg_id": "CartoonitoAsia.sg@SD",
+   "tvg_id": "CartoonitoAsia.sg@HD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png"
   },
   {
-   "name": "Clan (RTVE) 🇮🇳",
+   "name": "Clan (1080p) 🇪🇸",
    "group": "🧸 Kids",
-   "tvg_id": "clan.in@SD",
-   "logo": ""
+   "tvg_id": "Clan.es@SD",
+   "logo": "https://i.ibb.co/vv3FC2Nv/clan.png"
   },
   {
    "name": "Discovery Kids Latin America (1080p) 🇺🇸",
@@ -3175,9 +3169,9 @@
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png"
   },
   {
-   "name": "Disney Channel HD Hindi",
+   "name": "Disney Channel HD Hindi 🇮🇳",
    "group": "🧸 Kids",
-   "tvg_id": "DisneyChannelHD.in",
+   "tvg_id": "DisneyChannel.in@HD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hd_hindi.png"
   },
   {
@@ -3205,10 +3199,10 @@
    "logo": ""
   },
   {
-   "name": "Epic Kids (1080p) 🇮🇳",
+   "name": "Epic Kids Digital (1080p) 🇮🇳",
    "group": "🧸 Kids",
-   "tvg_id": "EpicKids.in",
-   "logo": ""
+   "tvg_id": "EpicKids.in@Digital",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GUBBARE/images/LOGO_HD/image.png"
   },
   {
    "name": "Kartoon Channel! (1080p) 🇺🇸",
@@ -3273,7 +3267,7 @@
   {
    "name": "Sony Yay! (1080p) 🇮🇳",
    "group": "🧸 Kids",
-   "tvg_id": "SonyYay.in@SD",
+   "tvg_id": "SonyYay.in@HD",
    "logo": "https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540"
   },
   {
@@ -3309,7 +3303,7 @@
   {
    "name": "ARY Qtv 🇵🇰",
    "group": "🕌 Religious",
-   "tvg_id": "aryqtv.pk@SD",
+   "tvg_id": "ARYQTV.pk@SD",
    "logo": ""
   },
   {
@@ -3355,15 +3349,15 @@
    "logo": "https://i.imgur.com/hqEbc49.png"
   },
   {
-   "name": "Makkah Live",
+   "name": "Makkah Live 🇸🇦",
    "group": "🕌 Religious",
-   "tvg_id": "MakkahLive.sa",
+   "tvg_id": "AlQuranAlKareemTV.sa@SD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_live.png"
   },
   {
-   "name": "Madinah Live",
+   "name": "Madinah Live 🇸🇦",
    "group": "🕌 Religious",
-   "tvg_id": "MedinaLive.sa",
+   "tvg_id": "AlSunnahAlNabawiyahTV.sa",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/medina_live.png"
   },
   {
@@ -3373,21 +3367,21 @@
    "logo": "https://i.imgur.com/vIJTVia.png"
   },
   {
-   "name": "Peace TV Bangla",
+   "name": "Peace TV Bangla (1080p) 🇦🇪",
    "group": "🕌 Religious",
-   "tvg_id": "PeaceTVBangla.in",
+   "tvg_id": "PeaceTVBangla.ae@SD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_bangla.png"
   },
   {
-   "name": "Paighan TV 🇵🇰",
+   "name": "Paigham Television (576p) 🇵🇰",
    "group": "🕌 Religious",
-   "tvg_id": "PaighanTV.pk@1",
-   "logo": ""
+   "tvg_id": "PaighamTelevision.pk@SD",
+   "logo": "https://i.imgur.com/zokC3gO.png"
   },
   {
-   "name": "Saudi Quran TV",
+   "name": "Saudi Quran TV 🇸🇦",
    "group": "🕌 Religious",
-   "tvg_id": "SaudiQuranTV.sa",
+   "tvg_id": "AlQuranAlKareemTV.sa@SD",
    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png"
   }
  ]
