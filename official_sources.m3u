@@ -24,7 +24,7 @@ https://edge01.iptv.digijadoo.net/live/boishakhi_tv/chunks.m3u8
 http://tv.maguraplex.net:8000/live/gazitvhd1/index.m3u8
 #EXTINF:-1 tvg-id="maasranga.in@SD" group-title="🎭 Entertainment",Maasranga HD BD
 http://cdn01.palki.tv/live/MaasrangaTV-M/index.m3u8
-#EXTINF:-1 tvg-id="RTV.bd" group-title="🎭 Entertainment",RTV (720p) 🇧🇩
+#EXTINF:-1 tvg-id="RTV.bd@SD" group-title="🎭 Entertainment",RTV (Bangladesh) (720p) 🇧🇩
 http://116.204.149.16/rtvhd/index.m3u8
 #EXTINF:-1 tvg-id="NexusTV.bd@SD" group-title="🎭 Entertainment",Nexus TV (576p) 🇧🇩
 http://cdn01.palki.tv/live/NexusTV-M/index.m3u8

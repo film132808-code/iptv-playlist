@@ -51,8 +51,8 @@
   {
    "name": "Boishakhi TV 🇧🇩",
    "group": "🎭 Entertainment",
-   "tvg_id": "BoishakhiTV.bd",
-   "logo": "https://i.ibb.co.com/bRWPFmnc/BOISHAKHI-TV-HD.png"
+   "tvg_id": "BoishakhiTV.bd@SD",
+   "logo": "https://i.imgur.com/gxL05Y4.png"
   },
   {
    "name": "BTV Chattogram 🇧🇩",
@@ -211,16 +211,16 @@
    "logo": "https://i.imgur.com/XUnWcZF.png"
   },
   {
-   "name": "Rajdhani TV SD (1080p) 🇧🇩",
+   "name": "Rajdhani TV (1080p) 🇧🇩",
    "group": "🎭 Entertainment",
-   "tvg_id": "RajdhaniTV.bd@SD",
+   "tvg_id": "RajdhaniTV.bd@HD",
    "logo": "https://i.imgur.com/MBm2gPz.jpeg"
   },
   {
-   "name": "RTV (720p) 🇧🇩",
+   "name": "RTV (Bangladesh) (720p) 🇧🇩",
    "group": "🎭 Entertainment",
-   "tvg_id": "RTV.bd",
-   "logo": ""
+   "tvg_id": "RTV.bd@SD",
+   "logo": "https://i.imgur.com/yu8ugqt.png"
   },
   {
    "name": "Rupasi Bangla (720p) 🇮🇳",
