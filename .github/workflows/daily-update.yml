@@ -3,7 +3,7 @@ name: Daily IPTV playlist update
 on:
   schedule:
     # 02:31 UTC = 08:31 Asia/Dhaka, every day
-    - cron: "31 2 * * *"
+    - cron: "31 2,8,14,20 * * *"
   workflow_dispatch: {}
 
 permissions:
