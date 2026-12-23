@@ -598,13 +598,13 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 
 # ⏳ 3. Duronto TV (720p) 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="DurontoTV.bd" tvg-logo="https://i.imgur.com/gXsddRK.png" group-title="🧸 Kids",Duronto TV (720p) 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="DurontoTV.bd" tvg-logo="https://i.imgur.com/gXsddRK.png" group-title="🧸 Kids",Duronto TV (720p) 🇧🇩
+https://playztv-apps.pages.dev/duronto-tv/index.m3u8
 
 # ⏳ 4. MAX Anime (1080p) 🇻🇪
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="🧸 Kids",MAX Anime (1080p) 🇻🇪
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="🧸 Kids",MAX Anime (1080p) 🇻🇪
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 
 # ============================================================
 # 🕌 Religious — মোট 6টি (✅ লিংক আছে 6টি, ⏳ লিংক নেই 0টি)
