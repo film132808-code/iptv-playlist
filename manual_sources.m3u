@@ -7,9 +7,9 @@
 # বাকি সব চ্যানেল iptv-org / Free-TV থেকে দিনে ৪ বার
 # অটো-আপডেট হয়, সেগুলো এই ফাইলে নেই।
 #
-# মোট manual চ্যানেল: 110টি
-#   ✅ লিংক আছে: 84টি (লিংক মরে গেলে শুধু লিংকের লাইনটা বদলান)
-#   ⏳ লিংক নেই: 26টি (নিচের নিয়মে লিংক বসান)
+# মোট manual চ্যানেল: 93টি
+#   ✅ লিংক আছে: 93টি (লিংক মরে গেলে শুধু লিংকের লাইনটা বদলান)
+#   ⏳ লিংক নেই: 0টি (লিংক ছাড়া চ্যানেলগুলো তালিকা থেকে বাদ দেওয়া হয়েছে)
 #
 # প্রতিটা চ্যানেলের উপরে 'কারণ' লেখা আছে — কেন এটা manual-এ:
 #   • index-এ আছে কিন্তু index লিংক চলছে না, অথবা
@@ -31,7 +31,7 @@
 # ============================================================
 
 # ============================================================
-# 🎭 Entertainment — মোট 34টি (✅ লিংক আছে 31টি, ⏳ লিংক নেই 3টি)
+# 🎭 Entertainment — মোট 31টি (✅ লিংক আছে 31টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -190,25 +190,8 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 #EXTINF:-1 tvg-id="APlusTV.pk@SD" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="🎭 Entertainment",A-Plus TV (576p) 🇵🇰
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 
-# ----- ⏳ লিংক নেই — লিংক বসালে চলবে -----
-
-# ⏳ 32. Nagorik TV 🇧🇩
-# কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
-##EXTINF:-1 tvg-id="nagoriktv.bd@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nagorik-tv-90b5d16aaf.png" group-title="🎭 Entertainment",Nagorik TV 🇧🇩
-## এখানে লিংক বসান
-
-# ⏳ 33. Green Entertainment 🇵🇰
-# কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
-##EXTINF:-1 tvg-id="greenentertainment.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/ur/f/f4/Green_Entertainment_logo.jpg?20230702081523" group-title="🎭 Entertainment",Green Entertainment 🇵🇰
-## এখানে লিংক বসান
-
-# ⏳ 34. Rossiya 1 Vainah (576i) 🇷🇺
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="Rossiya1Vainah.ru@SD" tvg-logo="https://i.imgur.com/GnbNG0r.png" group-title="🎭 Entertainment",Rossiya 1 Vainah (576i) 🇷🇺
-## এখানে লিংক বসান
-
 # ============================================================
-# 🎬 Movies — মোট 18টি (✅ লিংক আছে 15টি, ⏳ লিংক নেই 3টি)
+# 🎬 Movies — মোট 14টি (✅ লিংক আছে 14টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -258,47 +241,30 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select 🇮🇳
 https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 
-# ✅ 11. Goldmines 2 (576p) 🇮🇳
+# ✅ 10. Goldmines 2 (576p) 🇮🇳
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="Goldmines2.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/goldmines-2.png" group-title="🎬 Movies",Goldmines 2 (576p) 🇮🇳
 https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8
 
-# ✅ 12. Goldmines Bollywood (576p) 🇮🇳
+# ✅ 11. Goldmines Bollywood (576p) 🇮🇳
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="GoldminesBollywood.in@SD" tvg-logo="https://i.imgur.com/6mNQ9mM.png" group-title="🎬 Movies",Goldmines Bollywood (576p) 🇮🇳
 https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
 
-# ✅ 13. HBO Hits
+# ✅ 12. HBO Hits
 # কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
 #EXTINF:-1 tvg-id="HBOHits.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_hits.png" group-title="🎬 Movies",HBO Hits
 http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00%3A1A%3A79%3A07%3A07%3A43
 
-# ✅ 14. Mix Hollywood (1080p) 🇪🇬
+# ✅ 13. Mix Hollywood (1080p) 🇪🇬
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="MixHollywood.eg@SD" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="🎬 Movies",Mix Hollywood (1080p) 🇪🇬
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 
-# ✅ 15. Sony Max 2 🇮🇳
+# ✅ 14. Sony Max 2 🇮🇳
 # কারণ: index-এ Sony Max আছে, কিন্তু Sony Max 2 আলাদা চ্যানেল — index-এ নেই — তাই manual।
 #EXTINF:-1 tvg-id="SonyMax2.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="🎬 Movies",Sony Max 2 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
-
-# ----- ⏳ লিংক নেই — লিংক বসালে চলবে -----
-
-# ⏳ 16. Az Cinema (1080p) 🇲🇽
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="AzCinema.mx@SD" tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="🎬 Movies",Az Cinema (1080p) 🇲🇽
-## এখানে লিংক বসান
-
-# ⏳ 17. Zee Cine Classic (1080p) 🇮🇳
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="ZeeCineClassic.in@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN21000014R_20261026T044106SQUARE.png" group-title="🎬 Movies",Zee Cine Classic (1080p) 🇮🇳
-## এখানে লিংক বসান
-
-# ⏳ 18. Zee South Flix (1080p) 🇮🇳
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="ZeeSouthFlix.in@HD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100005T2_20260623T013351SQUARE.png" group-title="🎬 Movies",Zee South Flix (1080p) 🇮🇳
-## এখানে লিংক বসান
 
 # ============================================================
 # 📰 News — মোট 11টি (✅ লিংক আছে 11টি, ⏳ লিংক নেই 0টি)
@@ -362,7 +328,7 @@ https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
 https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8
 
 # ============================================================
-# 🎵 Music — মোট 16টি (✅ লিংক আছে 7টি, ⏳ লিংক নেই 9টি)
+# 🎵 Music — মোট 9টি (✅ লিংক আছে 9টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -402,53 +368,16 @@ https://hls.sunmusic.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="XITEHits.nl@UK" tvg-logo="https://i.imgur.com/N51Rp7E.png" group-title="🎵 Music",XITE Hits UK (1080p) 🇬🇧
 https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8
 
-# ----- ⏳ লিংক নেই — লিংক বসালে চলবে -----
-
 # ⏳ 8. 8XM (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="8XM.pk@HD" tvg-logo="https://i.imgur.com/KLrfKRn.png" group-title="🎵 Music",8XM (576p) 🇵🇰
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
 
 
-# ⏳ 9. AMC (1080p) 🇦🇫
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="AMC.af@SD" tvg-logo="https://i.imgur.com/yj8RNnG.png" group-title="🎵 Music",AMC (1080p) 🇦🇫
-## এখানে লিংক বসান
-
 # ⏳ 10. Jalwa TV (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="🎵 Music",Jalwa TV (576p) 🇵🇰
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
-
-# ⏳ 11. KN Music TV (1080p) 🇬🇧
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="🎵 Music",KN Music TV (1080p) 🇬🇧
-## এখানে লিংক বসান
-
-# ⏳ 12. Muz-TV (576p) 🇷🇺
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="🎵 Music",Muz-TV (576p) 🇷🇺
-## এখানে লিংক বসান
-
-# ⏳ 13. SONGTV Russia 🇷🇺
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="SONGTVRussia.ru@SD" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="🎵 Music",SONGTV Russia 🇷🇺
-## এখানে লিংক বসান
-
-# ⏳ 14. Steelbird Music (720p) [Not 24/7] 🇮🇳
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="SteelbirdMusic.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Steelbird_Music.png" group-title="🎵 Music",Steelbird Music (720p) [Not 24/7] 🇮🇳
-## এখানে লিংক বসান
-
-# ⏳ 15. Stryk TV (1080p) 🇺🇸
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="StrykTV.us@HD" tvg-logo="https://i.imgur.com/rKkHhkX.png" group-title="🎵 Music",Stryk TV (1080p) 🇺🇸
-## এখানে লিংক বসান
-
-# ⏳ 16. VOX Music TV (1080p) 🇵🇱
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="VOXMusicTV.pl@SD" tvg-logo="https://i.imgur.com/N993msF.png" group-title="🎵 Music",VOX Music TV (1080p) 🇵🇱
-## এখানে লিংক বসান
 
 # ============================================================
 # 🔬 Documentary & Science — মোট 3টি (✅ লিংক আছে 3টি, ⏳ লিংক নেই 0টি)
@@ -472,7 +401,7 @@ https://cc-qgrxgp51645lw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8
 
 # ============================================================
-# 🍳 Lifestyle — মোট 6টি (✅ লিংক আছে 3টি, ⏳ লিংক নেই 3টি)
+# 🍳 Lifestyle — মোট 5টি (✅ লিংক আছে 5টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -492,13 +421,6 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6aaa22790832
 #EXTINF:-1 tvg-id="custom.travelxp.bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-xp-bangla-915b903e5920a0475a26.png" group-title="🍳 Lifestyle",Travel XP Bangla
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/20622.ts
 
-# ----- ⏳ লিংক নেই — লিংক বসালে চলবে -----
-
-# ⏳ 4. Domashniy (576p) 🇷🇺
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="🍳 Lifestyle",Domashniy (576p) 🇷🇺
-## এখানে লিংক বসান
-
 # ⏳ 5. Masala TV (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" group-title="🍳 Lifestyle",Masala TV (576p) 🇵🇰
@@ -510,7 +432,7 @@ https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 
 # ============================================================
-# ⚽ Sports — মোট 12টি (✅ লিংক আছে 6টি, ⏳ লিংক নেই 6টি)
+# ⚽ Sports — মোট 10টি (✅ লিংক আছে 10টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -545,17 +467,10 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="⚽ Sports",Ten Sports 🇵🇰
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 
-# ----- ⏳ লিংক নেই — লিংক বসালে চলবে -----
-
 # ⏳ 7. A Sports 🇵🇰
 # কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
 #EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_sports.png" group-title="⚽ Sports",A Sports 🇵🇰
 https://live.msnetworks.net/a-sports/master.m3u8
-
-# ⏳ 8. Gazi TV 🇧🇩
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="gazitv.bd@SD" tvg-logo="https://i.imgur.com/2Lzhiq6.png" group-title="⚽ Sports",Gazi TV 🇧🇩
-## এখানে লিংক বসান
 
 # ⏳ 9. Golf Channel (United States) (576p) 🇺🇸
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
@@ -567,18 +482,13 @@ https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 #EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" group-title="⚽ Sports",PTV Sports (1080p) 🇵🇰
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-# ⏳ 11. Star Sports 1 Hindi 🇮🇳
-# কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
-##EXTINF:-1 tvg-id="StarSports1Hindi.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" group-title="⚽ Sports",Star Sports 1 Hindi 🇮🇳
-## এখানে লিংক বসান
-
 # ⏳ 12. T Sports 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="tsports.bd@SD" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="⚽ Sports",T Sports 🇧🇩
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 
 # ============================================================
-# 🧸 Kids — মোট 4টি (✅ লিংক আছে 2টি, ⏳ লিংক নেই 2টি)
+# 🧸 Kids — মোট 4টি (✅ লিংক আছে 4টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -592,8 +502,6 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
 # কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
 #EXTINF:-1 tvg-id="SonyYay.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="🧸 Kids",Sony Yay! (1080p) 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
-
-# ----- ⏳ লিংক নেই — লিংক বসালে চলবে -----
 
 # ⏳ 3. Duronto TV (720p) 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
