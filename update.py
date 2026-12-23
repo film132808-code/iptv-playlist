@@ -5,7 +5,8 @@ Daily IPTV playlist updater.
 - channels.json is the fixed template: channel names and categories
   never change on their own; within every category channels are kept
   in A-Z order by name (symbols/numbers first), and new channels must
-  be inserted in that A-Z position.
+  be inserted in that A-Z position. Entertainment and Movies have two
+  parts: Bangla channels first (A-Z), then the rest (A-Z).
 - Stream links come from iptv-org's public free-to-air index,
   official_sources.m3u (hand-verified official streams),
   manual_sources.m3u (links the repo owner adds by hand; checked
@@ -43,6 +44,54 @@ def sort_key(name):
     s = re.sub(r"\s+", " ", s).strip().replace("&", "\x00")
     return tuple((0, int(p), "") if p.isdigit() else (1, 0, p)
                  for p in re.split(r"(\d+)", s))
+
+# Entertainment and Movies only: Bangla channels sit first (A-Z),
+# then the remaining channels (A-Z). Every other category is a
+# single A-Z run. This set is the owner's original Bangla block in
+# those two groups, plus later Bengali additions (Tolly TV,
+# Cine Jomjomat); the name/flag check below also catches future
+# Bangla additions in these groups.
+BANGLA_FIRST = {
+    "🎭 Entertainment": {
+        "Aakaash Aath (576p) 🇮🇳", "Ananda TV (720p) 🇧🇩",
+        "Asian TV 🇧🇩", "ATN Bangla (720p) 🇧🇩", "ATN Bangla UK 🇧🇩",
+        "Bangla TV 🇧🇩", "Bangla Vision (720p) 🇧🇩", "Bijoy TV",
+        "Boishakhi TV 🇧🇩", "BTV Chattogram 🇧🇩", "BTV National 🇧🇩",
+        "Channel 1", "Channel 9 🇧🇩", "Channel I 🇧🇩",
+        "Channel S (Bangladesh) (720p) 🇧🇩", "Colors Bangla 🇮🇳",
+        "DD Bangla (576p) 🇮🇳", "Deepto TV 🇧🇩", "Desh TV 🇧🇩",
+        "Deshi TV (720p) 🇧🇩", "Ekushey TV (480p) 🇧🇩",
+        "Enterr 10 Bangla (720p) 🇮🇳", "Gazi TV (720p) 🇧🇩",
+        "Global TV 🇧🇩", "Jalsha Bangla BD",
+        "Khushboo Bangla (720p) 🇮🇳", "Maasranga HD BD",
+        "Mohona TV 🇧🇩", "My TV (Bangladesh) (480p) 🇧🇩",
+        "Nagorik TV 🇧🇩", "Nexus TV (576p) 🇧🇩",
+        "NTV (Bangladesh) (720p) 🇧🇩", "NTV Europe 🇧🇩",
+        "R Plus (1080p) 🇮🇳", "Rajdhani TV (1080p) 🇧🇩",
+        "RTV (Bangladesh) (720p) 🇧🇩", "Rupasi Bangla (720p) 🇮🇳",
+        "SA TV", "Star Jalsha HD (720p) 🇮🇳",
+        "Sony Aath (1080p) 🇮🇳", "Sun Bangla 🇮🇳",
+        "Zee Bangla HD (720p) 🇮🇳",
+    },
+    "🎬 Movies": {
+        "Amar Bangla 🇮🇳", "Amar Bangla Digital 🇮🇳", "Ananda TV",
+        "B Prime Bangla 🇮🇳", "Bangla Plus 🇮🇳", "Movie Bangla 🇧🇩",
+        "R Plus Gold (1080p) 🇮🇳", "Sonar Bangla (360p) 🇮🇳",
+        "ZB Cinema (1080p) 🇮🇳", "Cine Jomjomat (1080p) 🇮🇳",
+        "Tolly TV (1080p) 🇮🇳",
+    },
+}
+
+def bangla_part(channel):
+    """0 for the Bangla block of Entertainment/Movies, else 1."""
+    names = BANGLA_FIRST.get(channel["group"])
+    if names is None:
+        return 0
+    name = channel["name"]
+    if (name in names or "bangla" in name.casefold()
+            or "🇧🇩" in name or "(bangladesh)" in name.casefold()):
+        return 0
+    return 1
 
 def norm_id(s):
     # "Channel9.bd@SD" and "channel9.bd" are the same channel
@@ -128,11 +177,13 @@ def main():
     args = ap.parse_args()
 
     template = json.loads((HERE / "channels.json").read_text())["channels"]
-    # Keep category order, sort A-Z by name inside every category,
+    # Keep category order, sort A-Z by name inside every category
+    # (Entertainment/Movies: Bangla block first, then the rest),
     # so a newly added channel can never break the serial.
     cat_order = {g: i for i, g in
                  enumerate(dict.fromkeys(c["group"] for c in template))}
     template.sort(key=lambda c: (cat_order[c["group"]],
+                                 bangla_part(c),
                                  sort_key(c["name"])))
 
     # Sources come from sources.json: each entry is either a full
