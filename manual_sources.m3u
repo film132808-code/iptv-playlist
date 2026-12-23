@@ -209,7 +209,7 @@ https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 ## এখানে লিংক বসান
 
 # ============================================================
-# 🎬 Movies — মোট 17টি (✅ লিংক আছে 14টি, ⏳ লিংক নেই 3টি)
+# 🎬 Movies — মোট 18টি (✅ লিংক আছে 15টি, ⏳ লিংক নেই 3টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -284,33 +284,27 @@ http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00%3A1A%3A79%
 #EXTINF:-1 tvg-id="MixHollywood.eg@SD" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="🎬 Movies",Mix Hollywood (1080p) 🇪🇬
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 
+# ✅ 15. Sony Max 2 🇮🇳
+# কারণ: index-এ Sony Max আছে, কিন্তু Sony Max 2 আলাদা চ্যানেল — index-এ নেই — তাই manual।
+#EXTINF:-1 tvg-id="SonyMax2.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="🎬 Movies",Sony Max 2 🇮🇳
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
+
 # ----- ⏳ লিংক নেই — লিংক বসালে চলবে -----
 
-# ⏳ 15. Az Cinema (1080p) 🇲🇽
+# ⏳ 16. Az Cinema (1080p) 🇲🇽
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 ##EXTINF:-1 tvg-id="AzCinema.mx@SD" tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="🎬 Movies",Az Cinema (1080p) 🇲🇽
 ## এখানে লিংক বসান
 
-# ⏳ 16. Zee Cine Classic (1080p) 🇮🇳
+# ⏳ 17. Zee Cine Classic (1080p) 🇮🇳
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 ##EXTINF:-1 tvg-id="ZeeCineClassic.in@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN21000014R_20261026T044106SQUARE.png" group-title="🎬 Movies",Zee Cine Classic (1080p) 🇮🇳
 ## এখানে লিংক বসান
 
-# ⏳ 17. Zee South Flix (1080p) 🇮🇳
+# ⏳ 18. Zee South Flix (1080p) 🇮🇳
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 ##EXTINF:-1 tvg-id="ZeeSouthFlix.in@HD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100005T2_20260623T013351SQUARE.png" group-title="🎬 Movies",Zee South Flix (1080p) 🇮🇳
 ## এখানে লিংক বসান
-
-# ============================================================
-# Indian Movies — মোট 1টি (✅ লিংক আছে 1টি, ⏳ লিংক নেই 0টি)
-# ============================================================
-
-# ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
-
-# ✅ 1. Sony Max 2 🇮🇳
-# কারণ: index-এ Sony Max আছে, কিন্তু Sony Max 2 আলাদা চ্যানেল — index-এ নেই — তাই manual।
-#EXTINF:-1 tvg-id="SonyMax2.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max-2.png" group-title="Indian Movies",Sony Max 2 🇮🇳
-https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 
 # ============================================================
 # 📰 News — মোট 11টি (✅ লিংক আছে 11টি, ⏳ লিংক নেই 0টি)

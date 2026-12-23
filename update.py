@@ -2,8 +2,10 @@
 """
 Daily IPTV playlist updater.
 
-- channels.json is the fixed template: channel names, categories and
-  order never change.
+- channels.json is the fixed template: channel names and categories
+  never change on their own; within every category channels are kept
+  in A-Z order by name (symbols/numbers first), and new channels must
+  be inserted in that A-Z position.
 - Stream links come from iptv-org's public free-to-air index,
   official_sources.m3u (hand-verified official streams),
   manual_sources.m3u (links the repo owner adds by hand; checked
@@ -30,6 +32,17 @@ def norm(s):
     # drop quality tags, flag emoji / symbols, keep letters+digits
     s = re.sub(r"\b(hd|sd|fhd|uhd|4k)\b", "", s.lower())
     return re.sub(r"[^a-z0-9]", "", s)
+
+def sort_key(name):
+    """A-Z order within a category: symbols/numbers first, then
+    letters, case-insensitive, flags/emoji ignored."""
+    s = unicodedata.normalize("NFKD", name or "")
+    s = "".join(c for c in s if not unicodedata.combining(c)).casefold()
+    s = re.sub(r"^[^\w&]+", "", s)
+    s = re.sub(r"[^\w\s&!'\-.]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip().replace("&", "\x00")
+    return tuple((0, int(p), "") if p.isdigit() else (1, 0, p)
+                 for p in re.split(r"(\d+)", s))
 
 def norm_id(s):
     # "Channel9.bd@SD" and "channel9.bd" are the same channel
@@ -115,6 +128,12 @@ def main():
     args = ap.parse_args()
 
     template = json.loads((HERE / "channels.json").read_text())["channels"]
+    # Keep category order, sort A-Z by name inside every category,
+    # so a newly added channel can never break the serial.
+    cat_order = {g: i for i, g in
+                 enumerate(dict.fromkeys(c["group"] for c in template))}
+    template.sort(key=lambda c: (cat_order[c["group"]],
+                                 sort_key(c["name"])))
 
     # Sources come from sources.json: each entry is either a full
     # "url" or a GitHub "repo" + "path" (optional "branch").
