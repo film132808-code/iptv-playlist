@@ -847,6 +847,120 @@
    "logo": "https://i.imgur.com/4PAcpfM.png"
   },
   {
+   "name": "Star Bharat (576p) 🇬🇧",
+   "group": "🎭 Entertainment",
+   "tvg_id": "StarBharat.uk@SD",
+   "logo": "https://i.imgur.com/Q8ajPij.png"
+  },
+  {
+   "name": "DD National HD (1080p) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "DDNational.in@HD",
+   "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png"
+  },
+  {
+   "name": "DD India (1080p) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "DDIndia.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/s158251_ld_h15_aa.png?lock=720x540"
+  },
+  {
+   "name": "Big Magic (576p) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "BigMagic.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002YJ850.png?lock=720x540"
+  },
+  {
+   "name": "Swastik Stories (1080p) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "SwastikStories.in@SD",
+   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png"
+  },
+  {
+   "name": "Star Maa HD (720p) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "StarMaa.in@HD",
+   "logo": "https://i.imgur.com/5c9PVS0.png"
+  },
+  {
+   "name": "Star Pravah HD (720p) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "StarPravah.in@HD",
+   "logo": "https://i.imgur.com/ZT0u7AK.png"
+  },
+  {
+   "name": "Mazhavil Manorama HD (1080p) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "MazhavilManorama.in@HD",
+   "logo": "https://i.imgur.com/fjgzW20.png"
+  },
+  {
+   "name": "Colors Kannada HD (1080i) 🇮🇳",
+   "group": "🎭 Entertainment",
+   "tvg_id": "ColorsKannada.in@HD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_KANNADA_HD/images/LOGO_HD/image.png"
+  },
+  {
+   "name": "ITV2 (1080p) 🇬🇧",
+   "group": "🎭 Entertainment",
+   "tvg_id": "ITV2.uk@SD",
+   "logo": "https://i.imgur.com/2BpUK0W.png"
+  },
+  {
+   "name": "ITV3 (1080p) 🇬🇧",
+   "group": "🎭 Entertainment",
+   "tvg_id": "ITV3.uk@SD",
+   "logo": "https://i.imgur.com/JuyM2z5.png"
+  },
+  {
+   "name": "BBC One (720p) 🇬🇧",
+   "group": "🎭 Entertainment",
+   "tvg_id": "BBCOne.uk@London",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png"
+  },
+  {
+   "name": "BBC Two HD (720p) 🇬🇧",
+   "group": "🎭 Entertainment",
+   "tvg_id": "BBCTwo.uk@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png"
+  },
+  {
+   "name": "E! East (1080p) 🇺🇸",
+   "group": "🎭 Entertainment",
+   "tvg_id": "E.us@East",
+   "logo": "https://i.imgur.com/TWFDkap.png"
+  },
+  {
+   "name": "Hallmark Channel (1080p) 🇺🇸",
+   "group": "🎭 Entertainment",
+   "tvg_id": "HallmarkChannel.us@East",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Hallmark_Channel.svg/960px-Hallmark_Channel.svg.png"
+  },
+  {
+   "name": "Star World Middle East (720p) 🇦🇪",
+   "group": "🎭 Entertainment",
+   "tvg_id": "StarWorldMiddleEast.ae@SD",
+   "logo": "https://i.imgur.com/TD8d1eQ.png"
+  },
+  {
+   "name": "FX (United States) (720p) 🇺🇸",
+   "group": "🎭 Entertainment",
+   "tvg_id": "FX.us@East",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png"
+  },
+  {
+   "name": "Paramount Network (United States) (1080p) 🇺🇸",
+   "group": "🎭 Entertainment",
+   "tvg_id": "ParamountNetwork.us@East",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png"
+  },
+  {
+   "name": "SYFY (1080p) 🇺🇸",
+   "group": "🎭 Entertainment",
+   "tvg_id": "SYFY.us@East",
+   "logo": "https://i.imgur.com/4fMWhUE.png"
+  },
+  {
    "name": "Amar Bangla 🇮🇳",
    "group": "🎬 Movies",
    "tvg_id": "AmarBangla.in",
@@ -1433,6 +1547,90 @@
    "group": "🎬 Movies",
    "tvg_id": "ZeeSouthFlix.in@HD",
    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100005T2_20260623T013351SQUARE.png"
+  },
+  {
+   "name": "Tolly TV (1080p) 🇮🇳",
+   "group": "🎬 Movies",
+   "tvg_id": "TollyTV.in@HD",
+   "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aumnrs.png"
+  },
+  {
+   "name": "Cine Jomjomat (1080p) 🇮🇳",
+   "group": "🎬 Movies",
+   "tvg_id": "CineJomjomat.in@SD",
+   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png"
+  },
+  {
+   "name": "Bollygold (1080p) 🇮🇳",
+   "group": "🎬 Movies",
+   "tvg_id": "Bollygold.in@HD",
+   "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png"
+  },
+  {
+   "name": "Anmol Cinema (576p) 🇮🇳",
+   "group": "🎬 Movies",
+   "tvg_id": "AnmolCinema.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00260YG8.png?lock=720x540"
+  },
+  {
+   "name": "Oscar Movies Bhojpuri (720p) 🇮🇳",
+   "group": "🎬 Movies",
+   "tvg_id": "OscarMoviesBhojpuri.in@SD",
+   "logo": "https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540"
+  },
+  {
+   "name": "Pitaara (1080p) 🇮🇳",
+   "group": "🎬 Movies",
+   "tvg_id": "Pitaara.in@SD",
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LOGO_HD/image.png"
+  },
+  {
+   "name": "Warner TV Asia (720p) 🇺🇸",
+   "group": "🎬 Movies",
+   "tvg_id": "WarnerTVAsia.us@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "name": "GREAT! movies (1080p) 🇬🇧",
+   "group": "🎬 Movies",
+   "tvg_id": "GREATmovies.uk@UK",
+   "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png"
+  },
+  {
+   "name": "GREAT! romance (1080p) 🇬🇧",
+   "group": "🎬 Movies",
+   "tvg_id": "GREATromance.uk@UK",
+   "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png"
+  },
+  {
+   "name": "Lifetime Movies (1080p) 🇺🇸",
+   "group": "🎬 Movies",
+   "tvg_id": "LifetimeMovies.us@East",
+   "logo": "https://i.imgur.com/BWmqYTO.png"
+  },
+  {
+   "name": "Cinemax Classics (1080p) 🇺🇸",
+   "group": "🎬 Movies",
+   "tvg_id": "CinemaxClassics.us@East",
+   "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png"
+  },
+  {
+   "name": "IFC (1080p) 🇺🇸",
+   "group": "🎬 Movies",
+   "tvg_id": "IFC.us@East",
+   "logo": "https://i.imgur.com/bQdkyF9.png"
+  },
+  {
+   "name": "Charge! (1080p) 🇺🇸",
+   "group": "🎬 Movies",
+   "tvg_id": "Charge.us@SD",
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/"
+  },
+  {
+   "name": "DUST (1080p) 🇺🇸",
+   "group": "🎬 Movies",
+   "tvg_id": "DUST.us@SD",
+   "logo": "https://i.imgur.com/FxYhME9.png"
   },
   {
    "name": "ABP Ananda (1080p) 🇮🇳",
@@ -2303,6 +2501,78 @@
    "group": "🎵 Music",
    "tvg_id": "AtomicAcademyTV.ro@SD",
    "logo": "https://i.imgur.com/ZbrDIbZ.png"
+  },
+  {
+   "name": "NH BollyRaga (1080p) 🇮🇳",
+   "group": "🎵 Music",
+   "tvg_id": "NHBollyRaga.in@HD",
+   "logo": "https://i.ibb.co/BKB9mv1K/NH-Bolly-Raga.png"
+  },
+  {
+   "name": "Revolt (720p) 🇺🇸",
+   "group": "🎵 Music",
+   "tvg_id": "Revolt.us@SD",
+   "logo": "https://i.imgur.com/eaYnGpH.png"
+  },
+  {
+   "name": "Tarang Music (720p) 🇮🇳",
+   "group": "🎵 Music",
+   "tvg_id": "TarangMusic.in@SD",
+   "logo": "https://i.imgur.com/oSm8zFD.png"
+  },
+  {
+   "name": "Vevo Pop (1080p) 🇺🇸",
+   "group": "🎵 Music",
+   "tvg_id": "VevoPop.us@SD",
+   "logo": "https://i.imgur.com/dZHktKR.png"
+  },
+  {
+   "name": "Stingray Classic Rock (1080p) 🇨🇦",
+   "group": "🎵 Music",
+   "tvg_id": "StingrayClassicRock.ca@SD",
+   "logo": "https://i.imgur.com/FBgu8yB.png"
+  },
+  {
+   "name": "Qello Concerts by Stingray (1080p) 🇨🇦",
+   "group": "🎵 Music",
+   "tvg_id": "QelloConcertsbyStingray.ca@SD",
+   "logo": "https://i.imgur.com/IRyFTWq.png"
+  },
+  {
+   "name": "Deluxe Dance (1080p) 🇩🇪",
+   "group": "🎵 Music",
+   "tvg_id": "DeluxeDance.de@SD",
+   "logo": "https://i.imgur.com/Qu7t15Y.png"
+  },
+  {
+   "name": "One Music Television 🇩🇪",
+   "group": "🎵 Music",
+   "tvg_id": "OneMusicTelevision.de@SD",
+   "logo": "https://i.imgur.com/dLgoKJ0.png"
+  },
+  {
+   "name": "The Country Network (1080p) 🇺🇸",
+   "group": "🎵 Music",
+   "tvg_id": "TheCountryNetwork.us@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Country_Network_Logo.png"
+  },
+  {
+   "name": "Trace Urban (1080p) 🇫🇷",
+   "group": "🎵 Music",
+   "tvg_id": "TraceUrban.fr@SD",
+   "logo": "https://i.imgur.com/DLIbUMx.png"
+  },
+  {
+   "name": "Movie Music by Stingray (1080p) 🇨🇦",
+   "group": "🎵 Music",
+   "tvg_id": "MovieMusicbyStingray.ca@HD",
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s"
+  },
+  {
+   "name": "Stingray Soul Storm (1080p) 🇨🇦",
+   "group": "🎵 Music",
+   "tvg_id": "StingraySoulStorm.ca@SD",
+   "logo": "https://i.imgur.com/dU1KC3f.png"
   },
   {
    "name": "Animal Planet",
