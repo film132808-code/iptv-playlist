@@ -407,8 +407,9 @@ https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg012
 
 # ⏳ 8. 8XM (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="8XM.pk@HD" tvg-logo="https://i.imgur.com/KLrfKRn.png" group-title="🎵 Music",8XM (576p) 🇵🇰
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="8XM.pk@HD" tvg-logo="https://i.imgur.com/KLrfKRn.png" group-title="🎵 Music",8XM (576p) 🇵🇰
+https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
+
 
 # ⏳ 9. AMC (1080p) 🇦🇫
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
@@ -417,8 +418,8 @@ https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg012
 
 # ⏳ 10. Jalwa TV (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="🎵 Music",Jalwa TV (576p) 🇵🇰
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="🎵 Music",Jalwa TV (576p) 🇵🇰
+https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
 
 # ⏳ 11. KN Music TV (1080p) 🇬🇧
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
@@ -501,13 +502,13 @@ http://premiumtvs.space/live/YqXTywueEV/damp2purchase/20622.ts
 
 # ⏳ 5. Masala TV (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" group-title="🍳 Lifestyle",Masala TV (576p) 🇵🇰
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" group-title="🍳 Lifestyle",Masala TV (576p) 🇵🇰
+https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 
 # ⏳ 6. TV5Monde Style 🇫🇷
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="TV5MondeStyle.fr@SD" tvg-logo="https://i.imgur.com/cwC7Q2V.png" group-title="🍳 Lifestyle",TV5Monde Style 🇫🇷
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="TV5MondeStyle.fr@SD" tvg-logo="https://i.imgur.com/cwC7Q2V.png" group-title="🍳 Lifestyle",TV5Monde Style 🇫🇷
+https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 
 # ============================================================
 # ⚽ Sports — মোট 12টি (✅ লিংক আছে 6টি, ⏳ লিংক নেই 6টি)
@@ -549,8 +550,8 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 
 # ⏳ 7. A Sports 🇵🇰
 # কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
-##EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_sports.png" group-title="⚽ Sports",A Sports 🇵🇰
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_sports.png" group-title="⚽ Sports",A Sports 🇵🇰
+https://live.msnetworks.net/a-sports/master.m3u8
 
 # ⏳ 8. Gazi TV 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
@@ -559,13 +560,13 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 
 # ⏳ 9. Golf Channel (United States) (576p) 🇺🇸
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="⚽ Sports",Golf Channel (United States) (576p) 🇺🇸
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="⚽ Sports",Golf Channel (United States) (576p) 🇺🇸
+https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 
 # ⏳ 10. PTV Sports (1080p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" group-title="⚽ Sports",PTV Sports (1080p) 🇵🇰
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" group-title="⚽ Sports",PTV Sports (1080p) 🇵🇰
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 # ⏳ 11. Star Sports 1 Hindi 🇮🇳
 # কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
@@ -574,8 +575,8 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 
 # ⏳ 12. T Sports 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-##EXTINF:-1 tvg-id="tsports.bd@SD" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="⚽ Sports",T Sports 🇧🇩
-## এখানে লিংক বসান
+#EXTINF:-1 tvg-id="tsports.bd@SD" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="⚽ Sports",T Sports 🇧🇩
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 
 # ============================================================
 # 🧸 Kids — মোট 4টি (✅ লিংক আছে 2টি, ⏳ লিংক নেই 2টি)
