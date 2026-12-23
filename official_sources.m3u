@@ -182,3 +182,5 @@ https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingraySoulStorm.ca@SD" tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="🎵 Music",Stingray Soul Storm (1080p) 🇨🇦
 https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="🎬 Movies",B4U Bhojpuri (1080p) 🇮🇳
+https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8

@@ -259,11 +259,6 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select 🇮🇳
 https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 
-# ✅ 10. B4U Bhojpuri (1080p) 🇮🇳
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
-#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="🎬 Movies",B4U Bhojpuri (1080p) 🇮🇳
-https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
-
 # ✅ 11. Goldmines 2 (576p) 🇮🇳
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="Goldmines2.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/goldmines-2.png" group-title="🎬 Movies",Goldmines 2 (576p) 🇮🇳
