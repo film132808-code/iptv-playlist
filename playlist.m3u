@@ -827,7 +827,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/pl
 https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png" group-title="🎵 Music",Zoom (India) (720p) 🇮🇳
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanet.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png" group-title="🔬 Documentary & Science",Animal Planet
+#EXTINF:-1 tvg-id="AnimalPlanet.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png" group-title="🔬 Documentary & Science",Animal Planet 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🔬 Documentary & Science",Animal Planet UK (720p) 🇬🇧
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
@@ -843,12 +843,12 @@ https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="DDKisan.in@SD" tvg-logo="https://i.imgur.com/x56WJEa.png" group-title="🔬 Documentary & Science",DD Kisan (1080p) 🇮🇳
 https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956" group-title="🔬 Documentary & Science",Discovery Channel (Czech Republic) 🇨🇿
+#EXTINF:-1 tvg-id="DiscoveryChannel.in@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956" group-title="🔬 Documentary & Science",Discovery Channel (Czech Republic) 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="🔬 Documentary & Science",Discovery Channel Middle East & Africa (720p) 🇺🇸
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.in@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="🔬 Documentary & Science",Discovery Science (1080p) 🇮🇳
-http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="🔬 Documentary & Science",Discovery World (1080p) 🇺🇸
 http://168.196.127.137:6001/play/a097/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="🔬 Documentary & Science",Disney Channel (United States) (720p) 🇺🇸
