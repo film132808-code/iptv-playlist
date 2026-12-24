@@ -828,7 +828,7 @@ https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png" group-title="🎵 Music",Zoom (India) (720p) 🇮🇳
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png" group-title="🔬 Documentary & Science",Animal Planet
-http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🔬 Documentary & Science",Animal Planet UK (720p) 🇬🇧
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-title="🔬 Documentary & Science",Animaux (720p) 🇫🇷
@@ -844,7 +844,7 @@ https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 #EXTINF:-1 tvg-id="DDKisan.in@SD" tvg-logo="https://i.imgur.com/x56WJEa.png" group-title="🔬 Documentary & Science",DD Kisan (1080p) 🇮🇳
 https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956" group-title="🔬 Documentary & Science",Discovery Channel (Czech Republic) 🇨🇿
-http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="🔬 Documentary & Science",Discovery Channel Middle East & Africa (720p) 🇺🇸
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.in@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="🔬 Documentary & Science",Discovery Science (1080p) 🇮🇳
@@ -948,7 +948,7 @@ https://brightstar-sls-pull-secure.akamaized.net/brightstarsls/stream.m3u8
 #EXTINF:-1 tvg-id="TheDesignNetwork.us@SD" tvg-logo="https://i.imgur.com/J5YJ3r3.png" group-title="🍳 Lifestyle",The Design Network (1080p) 🇺🇸
 https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TLC.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tlc.png" group-title="🍳 Lifestyle",TLC (India)
-http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8
 #EXTINF:-1 tvg-id="TravelChannel.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-channel.png" group-title="🍳 Lifestyle",Travel Channel
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 tvg-id="custom.travelxp.bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-xp-bangla-915b903e5920a0475a26.png" group-title="🍳 Lifestyle",Travel XP Bangla
