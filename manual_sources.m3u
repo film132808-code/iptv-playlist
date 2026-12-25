@@ -7,8 +7,8 @@
 # বাকি সব চ্যানেল iptv-org / Free-TV থেকে দিনে ৪ বার
 # অটো-আপডেট হয়, সেগুলো এই ফাইলে নেই।
 #
-# মোট manual চ্যানেল: 94টি
-#   ✅ লিংক আছে: 94টি (লিংক মরে গেলে শুধু লিংকের লাইনটা বদলান)
+# মোট manual চ্যানেল: 93টি
+#   ✅ লিংক আছে: 93টি (লিংক মরে গেলে শুধু লিংকের লাইনটা বদলান)
 #   ⏳ লিংক নেই: 0টি (লিংক ছাড়া চ্যানেলগুলো তালিকা থেকে বাদ দেওয়া হয়েছে)
 #
 # প্রতিটা চ্যানেলের উপরে 'কারণ' লেখা আছে — কেন এটা manual-এ:
@@ -373,13 +373,13 @@ https://hls.sunmusic.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="XITEHits.nl@UK" tvg-logo="https://i.imgur.com/N51Rp7E.png" group-title="🎵 Music",XITE Hits UK (1080p) 🇬🇧
 https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8
 
-# ⏳ 8. 8XM (576p) 🇵🇰
+# ✅ 8. 8XM (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="8XM.pk@HD" tvg-logo="https://i.imgur.com/KLrfKRn.png" group-title="🎵 Music",8XM (576p) 🇵🇰
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
 
 
-# ⏳ 10. Jalwa TV (576p) 🇵🇰
+# ✅ 9. Jalwa TV (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="🎵 Music",Jalwa TV (576p) 🇵🇰
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
@@ -426,18 +426,18 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6aaa22790832
 #EXTINF:-1 tvg-id="custom.travelxp.bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-xp-bangla-915b903e5920a0475a26.png" group-title="🍳 Lifestyle",Travel XP Bangla
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/20622.ts
 
-# ⏳ 5. Masala TV (576p) 🇵🇰
+# ✅ 4. Masala TV (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" group-title="🍳 Lifestyle",Masala TV (576p) 🇵🇰
 https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 
-# ⏳ 6. TV5Monde Style 🇫🇷
+# ✅ 5. TV5Monde Style 🇫🇷
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="TV5MondeStyle.fr@SD" tvg-logo="https://i.imgur.com/cwC7Q2V.png" group-title="🍳 Lifestyle",TV5Monde Style 🇫🇷
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 
 # ============================================================
-# ⚽ Sports — মোট 10টি (✅ লিংক আছে 10টি, ⏳ লিংক নেই 0টি)
+# ⚽ Sports — মোট 9টি (✅ লিংক আছে 9টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -472,22 +472,18 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="⚽ Sports",Ten Sports 🇵🇰
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 
-# ⏳ 7. A Sports 🇵🇰
+# ✅ 7. A Sports 🇵🇰
 # কারণ: iptv-org/Free-TV index-এ এই চ্যানেল নেই — তাই manual।
 #EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_sports.png" group-title="⚽ Sports",A Sports 🇵🇰
 https://live.msnetworks.net/a-sports/master.m3u8
 
-# ⏳ 9. Golf Channel (United States) (576p) 🇺🇸
-# কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
-#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="⚽ Sports",Golf Channel (United States) (576p) 🇺🇸
-https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 
-# ⏳ 10. PTV Sports (1080p) 🇵🇰
+# ✅ 8. PTV Sports (1080p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" group-title="⚽ Sports",PTV Sports (1080p) 🇵🇰
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-# ⏳ 12. T Sports 🇧🇩
+# ✅ 9. T Sports 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="tsports.bd@SD" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="⚽ Sports",T Sports 🇧🇩
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
@@ -508,12 +504,12 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
 #EXTINF:-1 tvg-id="SonyYay.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="🧸 Kids",Sony Yay! (1080p) 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 
-# ⏳ 3. Duronto TV (720p) 🇧🇩
+# ✅ 3. Duronto TV (720p) 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="DurontoTV.bd" tvg-logo="https://i.imgur.com/gXsddRK.png" group-title="🧸 Kids",Duronto TV (720p) 🇧🇩
 https://playztv-apps.pages.dev/duronto-tv/index.m3u8
 
-# ⏳ 4. MAX Anime (1080p) 🇻🇪
+# ✅ 4. MAX Anime (1080p) 🇻🇪
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — লিংক বসালে চলবে; index লিংক চলা শুরু করলে বট নিজেই নেবে — তাই manual।
 #EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="🧸 Kids",MAX Anime (1080p) 🇻🇪
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
