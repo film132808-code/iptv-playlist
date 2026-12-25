@@ -7,8 +7,8 @@
 # বাকি সব চ্যানেল iptv-org / Free-TV থেকে দিনে ৪ বার
 # অটো-আপডেট হয়, সেগুলো এই ফাইলে নেই।
 #
-# মোট manual চ্যানেল: 93টি
-#   ✅ লিংক আছে: 93টি (লিংক মরে গেলে শুধু লিংকের লাইনটা বদলান)
+# মোট manual চ্যানেল: 94টি
+#   ✅ লিংক আছে: 94টি (লিংক মরে গেলে শুধু লিংকের লাইনটা বদলান)
 #   ⏳ লিংক নেই: 0টি (লিংক ছাড়া চ্যানেলগুলো তালিকা থেকে বাদ দেওয়া হয়েছে)
 #
 # প্রতিটা চ্যানেলের উপরে 'কারণ' লেখা আছে — কেন এটা manual-এ:
@@ -31,7 +31,7 @@
 # ============================================================
 
 # ============================================================
-# 🎭 Entertainment — মোট 31টি (✅ লিংক আছে 31টি, ⏳ লিংক নেই 0টি)
+# 🎭 Entertainment — মোট 32টি (✅ লিংক আছে 32টি, ⏳ লিংক নেই 0টি)
 # ============================================================
 
 # ----- ✅ লিংক আছে — মরে গেলে লিংকের লাইনটা বদলান -----
@@ -160,32 +160,37 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
 #EXTINF:-1 tvg-id="ZeeAnmol.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-anmol.png" group-title="🎭 Entertainment",Zee Anmol 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 
-# ✅ 26. ATN Bangla (720p) 🇧🇩
+# ✅ 26. FX TV
+# কারণ: আপনার দেওয়া লিংক — iptv-org/Free-TV index-এ এই চ্যানেল নেই, তাই manual; লিংক মরে গেলে শুধু লিংকের লাইনটা বদলাবেন।
+#EXTINF:-1 tvg-id="019de785-3bc7-7ba1-b72d-13662809fa0b" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_aac39f78c7d0e3df940fda4299217e86_playmist_fx_tv400x400.jpg" group-title="🎭 Entertainment",FX TV
+https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
+
+# ✅ 27. ATN Bangla (720p) 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-logo="https://i.imgur.com/K1HmMRz.png" group-title="🎭 Entertainment",ATN Bangla (720p) 🇧🇩
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
 
-# ✅ 27. Jalsha Bangla BD
+# ✅ 28. Jalsha Bangla BD
 # কারণ: index-এ Star Jalsha (ভারত) আছে, কিন্তু Jalsha Bangla BD আলাদা — index-এ নেই — তাই manual।
 #EXTINF:-1 tvg-id="JalshaBanglaBD.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalsha-bangla-bd.png" group-title="🎭 Entertainment",Jalsha Bangla BD
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 
-# ✅ 28. Nexus TV (576p) 🇧🇩
+# ✅ 29. Nexus TV (576p) 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="NexusTV.bd@SD" tvg-logo="https://i.imgur.com/XcJZKg4.png" group-title="🎭 Entertainment",Nexus TV (576p) 🇧🇩
 https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
 
-# ✅ 29. NTV (Bangladesh) (720p) 🇧🇩
+# ✅ 30. NTV (Bangladesh) (720p) 🇧🇩
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="NTV.bd@SD" tvg-logo="https://i.imgur.com/l75bDTx.png" group-title="🎭 Entertainment",NTV (Bangladesh) (720p) 🇧🇩
 https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
 
-# ✅ 30. Sony Aath (1080p) 🇮🇳
+# ✅ 31. Sony Aath (1080p) 🇮🇳
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="SonyAath.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png" group-title="🎭 Entertainment",Sony Aath (1080p) 🇮🇳
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 
-# ✅ 31. A-Plus TV (576p) 🇵🇰
+# ✅ 32. A-Plus TV (576p) 🇵🇰
 # কারণ: iptv-org/Free-TV-তে এই চ্যানেল আছে, কিন্তু index লিংকটা এখন চলছে না (পরীক্ষায় সাড়া নেই) — তাই আপনার লিংকই ভরসা — তাই manual।
 #EXTINF:-1 tvg-id="APlusTV.pk@SD" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="🎭 Entertainment",A-Plus TV (576p) 🇵🇰
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
